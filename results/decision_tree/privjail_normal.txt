@@ -1,0 +1,325 @@
+
+Fri Feb 20 17:35:46 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 0.1
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 0.1
+seed : None
+Decision tree constructed (0.398427 s).
+Consumed privacy budget (data/adult_train.csv): eps=0.05
+node count: 28, leaf count: 26, depth: 3
+Accuracy: 0.783732 (11803 / 15060)
+
+real	0m3.147s
+user	0m6.816s
+sys	0m0.143s
+Fri Feb 20 17:35:49 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 1.0
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 1
+seed : None
+Decision tree constructed (1.744658 s).
+Consumed privacy budget (data/adult_train.csv): eps=1
+node count: 141, leaf count: 130, depth: 6
+Accuracy: 0.826096 (12441 / 15060)
+
+real	0m4.159s
+user	0m8.303s
+sys	0m0.096s
+Fri Feb 20 17:35:54 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 10.0
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 10
+seed : None
+Decision tree constructed (9.657793 s).
+Consumed privacy budget (data/adult_train.csv): eps=10
+node count: 1013, leaf count: 954, depth: 6
+Accuracy: 0.841833 (12678 / 15060)
+
+real	0m12.139s
+user	0m16.259s
+sys	0m0.121s
+Fri Feb 20 17:36:06 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 0.1
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 0.1
+seed : None
+Decision tree constructed (0.396560 s).
+Consumed privacy budget (data/adult_train.csv): eps=0.05
+node count: 37, leaf count: 35, depth: 3
+Accuracy: 0.793692 (11953 / 15060)
+
+real	0m2.698s
+user	0m6.831s
+sys	0m0.105s
+Fri Feb 20 17:36:09 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 1.0
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 1
+seed : None
+Decision tree constructed (1.885801 s).
+Consumed privacy budget (data/adult_train.csv): eps=1
+node count: 148, leaf count: 136, depth: 6
+Accuracy: 0.825564 (12433 / 15060)
+
+real	0m4.259s
+user	0m8.383s
+sys	0m0.120s
+Fri Feb 20 17:36:13 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 10.0
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 10
+seed : None
+Decision tree constructed (8.829851 s).
+Consumed privacy budget (data/adult_train.csv): eps=10
+node count: 858, leaf count: 803, depth: 6
+Accuracy: 0.840704 (12661 / 15060)
+
+real	0m11.307s
+user	0m15.414s
+sys	0m0.130s
+Fri Feb 20 17:36:24 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 0.1
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 0.1
+seed : None
+Decision tree constructed (0.398788 s).
+Consumed privacy budget (data/adult_train.csv): eps=0.05
+node count: 37, leaf count: 35, depth: 3
+Accuracy: 0.785193 (11825 / 15060)
+
+real	0m2.709s
+user	0m6.856s
+sys	0m0.094s
+Fri Feb 20 17:36:27 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 1.0
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 1
+seed : None
+Decision tree constructed (1.420923 s).
+Consumed privacy budget (data/adult_train.csv): eps=1
+node count: 154, leaf count: 146, depth: 6
+Accuracy: 0.823174 (12397 / 15060)
+
+real	0m3.786s
+user	0m7.957s
+sys	0m0.099s
+Fri Feb 20 17:36:31 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 10.0
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 10
+seed : None
+Decision tree constructed (10.035161 s).
+Consumed privacy budget (data/adult_train.csv): eps=10
+node count: 1044, leaf count: 984, depth: 6
+Accuracy: 0.840106 (12652 / 15060)
+
+real	0m12.657s
+user	0m16.755s
+sys	0m0.123s
+Fri Feb 20 17:36:43 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 0.1
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 0.1
+seed : None
+Decision tree constructed (1.012891 s).
+Consumed privacy budget (data/adult_train.csv): eps=0.1
+node count: 110, leaf count: 104, depth: 6
+Accuracy: 0.810558 (12207 / 15060)
+
+real	0m3.882s
+user	0m7.874s
+sys	0m0.115s
+Fri Feb 20 17:36:47 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 1.0
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 1
+seed : None
+Decision tree constructed (1.745795 s).
+Consumed privacy budget (data/adult_train.csv): eps=1
+node count: 122, leaf count: 111, depth: 6
+Accuracy: 0.826428 (12446 / 15060)
+
+real	0m4.363s
+user	0m8.289s
+sys	0m0.127s
+Fri Feb 20 17:36:52 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 10.0
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 10
+seed : None
+Decision tree constructed (9.296640 s).
+Consumed privacy budget (data/adult_train.csv): eps=10
+node count: 949, leaf count: 893, depth: 6
+Accuracy: 0.838645 (12630 / 15060)
+
+real	0m11.851s
+user	0m16.002s
+sys	0m0.103s
+Fri Feb 20 17:37:04 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 0.1
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 0.1
+seed : None
+Decision tree constructed (1.033324 s).
+Consumed privacy budget (data/adult_train.csv): eps=0.1
+node count: 125, leaf count: 119, depth: 6
+Accuracy: 0.772643 (11636 / 15060)
+
+real	0m3.743s
+user	0m7.842s
+sys	0m0.115s
+Fri Feb 20 17:37:07 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 1.0
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 1
+seed : None
+Decision tree constructed (2.127782 s).
+Consumed privacy budget (data/adult_train.csv): eps=1
+node count: 242, leaf count: 230, depth: 6
+Accuracy: 0.823440 (12401 / 15060)
+
+real	0m4.565s
+user	0m8.713s
+sys	0m0.093s
+Fri Feb 20 17:37:12 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 10.0
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 10
+seed : None
+Decision tree constructed (10.125167 s).
+Consumed privacy budget (data/adult_train.csv): eps=10
+node count: 992, leaf count: 929, depth: 6
+Accuracy: 0.842032 (12681 / 15060)
+
+real	0m12.583s
+user	0m16.736s
+sys	0m0.107s
+Fri Feb 20 17:37:25 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 0.1
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 0.1
+seed : None
+Decision tree constructed (0.583421 s).
+Consumed privacy budget (data/adult_train.csv): eps=0.0667
+node count: 61, leaf count: 58, depth: 4
+Accuracy: 0.788579 (11876 / 15060)
+
+real	0m2.802s
+user	0m6.935s
+sys	0m0.115s
+Fri Feb 20 17:37:27 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 1.0
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 1
+seed : None
+Decision tree constructed (1.710904 s).
+Consumed privacy budget (data/adult_train.csv): eps=1
+node count: 127, leaf count: 116, depth: 6
+Accuracy: 0.827025 (12455 / 15060)
+
+real	0m4.092s
+user	0m8.224s
+sys	0m0.109s
+Fri Feb 20 17:37:32 JST 2026
+--------------------------------------------------------------------------------
+remote      : False
+host        : localhost
+port        : 12345
+eps         : 10.0
+seed        : None
+--------------------------------------------------------------------------------
+eps  : 10
+seed : None
+Decision tree constructed (10.633371 s).
+Consumed privacy budget (data/adult_train.csv): eps=10
+node count: 987, leaf count: 921, depth: 6
+Accuracy: 0.841899 (12679 / 15060)
+
+real	0m13.119s
+user	0m17.248s
+sys	0m0.110s

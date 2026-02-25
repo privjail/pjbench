@@ -1,0 +1,1441 @@
+
+Sat Feb 21 10:08:28 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 0.1
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 281276).
+Initial Sigma 1016.8802844468098
+Budget Used 7.306792071840745e-06 / 0.00012034716353620051
+Measuring Clique ('relationship', 'sex')
+Budget Used 7.844056194770211e-06 / 0.00012034716353620051
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 8.381320317699678e-06 / 0.00012034716353620051
+Measuring Clique ('marital-status', 'sex')
+Budget Used 8.918584440629146e-06 / 0.00012034716353620051
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 9.455848563558613e-06 / 0.00012034716353620051
+Measuring Clique ('sex', 'income>50K')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 508.4401422234049
+Budget Used 1.1604905055276479e-05 / 0.00012034716353620051
+Measuring Clique ('occupation', 'sex')
+Budget Used 1.3753961546994346e-05 / 0.00012034716353620051
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 1.590301803871221e-05 / 0.00012034716353620051
+Measuring Clique ('workclass', 'sex')
+Budget Used 1.8052074530430075e-05 / 0.00012034716353620051
+Measuring Clique ('workclass',)
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 254.22007111170245
+Budget Used 2.664830049730154e-05 / 0.00012034716353620051
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 3.524452646417301e-05 / 0.00012034716353620051
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 4.384075243104447e-05 / 0.00012034716353620051
+Measuring Clique ('fnlwgt',)
+Budget Used 5.243697839791594e-05 / 0.00012034716353620051
+Measuring Clique ('age',)
+Budget Used 6.1033204364787405e-05 / 0.00012034716353620051
+Measuring Clique ('occupation', 'sex')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 127.11003555585123
+Budget Used 0.00012034716353620051 / 0.00012034716353620051
+Measuring Clique ('sex', 'hours-per-week')
+Generating Data...
+Data synthesis done (292.390885 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(0.10000000000100001, 1e-09)]
+└─ ApproxDPAccountant[spent=(0.10000000000000027, 1e-09), limit=(0.10000000000100001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.00012034716353620048]}
+Average Error:  0.14994468643968745
+Consumed privacy budget (../data/adult.csv): eps=0.1, delta=1e-09
+
+real	5m15.933s
+user	8m15.236s
+sys	0m32.947s
+Sat Feb 21 10:13:46 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 1.0
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 281656).
+Initial Sigma 102.7764759346315
+Budget Used 0.0007152847382800885 / 0.011781160395201457
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 0.000767879204330095 / 0.011781160395201457
+Measuring Clique ('relationship', 'sex')
+Budget Used 0.0008204736703801015 / 0.011781160395201457
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 0.000873068136430108 / 0.011781160395201457
+Measuring Clique ('occupation', 'sex')
+Budget Used 0.0009256626024801146 / 0.011781160395201457
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.000978257068530121 / 0.011781160395201457
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 0.0010308515345801275 / 0.011781160395201457
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 0.001083446000630134 / 0.011781160395201457
+Measuring Clique ('relationship', 'race')
+Budget Used 0.0011360404666801405 / 0.011781160395201457
+Measuring Clique ('workclass', 'relationship')
+Budget Used 0.001188634932730147 / 0.011781160395201457
+Measuring Clique ('education-num', 'sex')
+Budget Used 0.0012412293987801536 / 0.011781160395201457
+Measuring Clique ('sex', 'income>50K')
+Budget Used 0.0012938238648301601 / 0.011781160395201457
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.0013464183308801666 / 0.011781160395201457
+Measuring Clique ('workclass', 'income>50K')
+Budget Used 0.0013990127969301732 / 0.011781160395201457
+Measuring Clique ('marital-status', 'sex')
+Budget Used 0.0014516072629801797 / 0.011781160395201457
+Measuring Clique ('sex',)
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 51.38823796731575
+Budget Used 0.0016619851271802058 / 0.011781160395201457
+Measuring Clique ('age', 'income>50K')
+Budget Used 0.0018723629913802318 / 0.011781160395201457
+Measuring Clique ('hours-per-week', 'income>50K')
+Budget Used 0.0020827408555802577 / 0.011781160395201457
+Measuring Clique ('education-num', 'relationship')
+Budget Used 0.002293118719780284 / 0.011781160395201457
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.00250349658398031 / 0.011781160395201457
+Measuring Clique ('sex', 'hours-per-week')
+Budget Used 0.002713874448180336 / 0.011781160395201457
+Measuring Clique ('marital-status', 'race')
+Budget Used 0.002924252312380362 / 0.011781160395201457
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 0.003134630176580388 / 0.011781160395201457
+Measuring Clique ('occupation', 'race')
+Budget Used 0.003345008040780414 / 0.011781160395201457
+Measuring Clique ('relationship', 'race')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 25.694118983657876
+Budget Used 0.004186519497580518 / 0.011781160395201457
+Measuring Clique ('age', 'marital-status')
+Budget Used 0.0050280309543806224 / 0.011781160395201457
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.005869542411180727 / 0.011781160395201457
+Measuring Clique ('capital-gain', 'income>50K')
+Budget Used 0.006711053867980831 / 0.011781160395201457
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.0075525653247809355 / 0.011781160395201457
+Measuring Clique ('race', 'native-country')
+Budget Used 0.00839407678158104 / 0.011781160395201457
+Measuring Clique ('fnlwgt', 'income>50K')
+Budget Used 0.009235588238381144 / 0.011781160395201457
+Measuring Clique ('workclass', 'relationship')
+Budget Used 0.010077099695181248 / 0.011781160395201457
+Measuring Clique ('education-num', 'marital-status')
+Budget Used 0.010918611151981353 / 0.011781160395201457
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 0.011781160395201457 / 0.011781160395201457
+Measuring Clique ('workclass', 'race')
+Generating Data...
+Data synthesis done (1045.046153 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(1.000000000001, 1e-09)]
+└─ ApproxDPAccountant[spent=(1.0000000000000018, 1e-09), limit=(1.000000000001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.011781160395201459]}
+Average Error:  0.04538197529921118
+Consumed privacy budget (../data/adult.csv): eps=1, delta=1e-09
+
+real	17m48.644s
+user	31m2.568s
+sys	1m26.264s
+Sat Feb 21 10:31:37 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 10.0
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 282102).
+Initial Sigma 11.261598548379274
+Budget Used 0.05957531125481417 / 0.9812404206675275
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 0.06395584884707992 / 0.9812404206675275
+Measuring Clique ('relationship', 'sex')
+Budget Used 0.06833638643934567 / 0.9812404206675275
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.07271692403161142 / 0.9812404206675275
+Measuring Clique ('age', 'marital-status')
+Budget Used 0.07709746162387718 / 0.9812404206675275
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.08147799921614293 / 0.9812404206675275
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 0.08585853680840869 / 0.9812404206675275
+Measuring Clique ('occupation', 'sex')
+Budget Used 0.09023907440067444 / 0.9812404206675275
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 0.0946196119929402 / 0.9812404206675275
+Measuring Clique ('hours-per-week', 'income>50K')
+Budget Used 0.09900014958520595 / 0.9812404206675275
+Measuring Clique ('education-num', 'relationship')
+Budget Used 0.1033806871774717 / 0.9812404206675275
+Measuring Clique ('sex', 'hours-per-week')
+Budget Used 0.10776122476973746 / 0.9812404206675275
+Measuring Clique ('marital-status', 'occupation')
+Budget Used 0.11214176236200321 / 0.9812404206675275
+Measuring Clique ('capital-gain', 'income>50K')
+Budget Used 0.11652229995426897 / 0.9812404206675275
+Measuring Clique ('age', 'relationship')
+Budget Used 0.12090283754653472 / 0.9812404206675275
+Measuring Clique ('workclass', 'relationship')
+Budget Used 0.12528337513880047 / 0.9812404206675275
+Measuring Clique ('age', 'income>50K')
+Budget Used 0.12966391273106623 / 0.9812404206675275
+Measuring Clique ('relationship', 'race')
+Budget Used 0.13404445032333198 / 0.9812404206675275
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 0.13842498791559774 / 0.9812404206675275
+Measuring Clique ('race', 'native-country')
+Budget Used 0.1428055255078635 / 0.9812404206675275
+Measuring Clique ('occupation', 'race')
+Budget Used 0.14718606310012924 / 0.9812404206675275
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.151566600692395 / 0.9812404206675275
+Measuring Clique ('relationship', 'hours-per-week')
+Budget Used 0.15594713828466075 / 0.9812404206675275
+Measuring Clique ('marital-status', 'sex')
+Budget Used 0.1603276758769265 / 0.9812404206675275
+Measuring Clique ('education-num', 'marital-status')
+Budget Used 0.16470821346919226 / 0.9812404206675275
+Measuring Clique ('capital-loss', 'income>50K')
+Budget Used 0.16908875106145801 / 0.9812404206675275
+Measuring Clique ('workclass', 'education-num')
+Budget Used 0.17346928865372377 / 0.9812404206675275
+Measuring Clique ('marital-status', 'race')
+Budget Used 0.17784982624598952 / 0.9812404206675275
+Measuring Clique ('workclass', 'income>50K')
+Budget Used 0.18223036383825528 / 0.9812404206675275
+Measuring Clique ('workclass', 'race')
+Budget Used 0.18661090143052103 / 0.9812404206675275
+Measuring Clique ('workclass', 'marital-status')
+Budget Used 0.19099143902278679 / 0.9812404206675275
+Measuring Clique ('workclass', 'sex')
+Budget Used 0.19537197661505254 / 0.9812404206675275
+Measuring Clique ('occupation', 'hours-per-week')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 5.630799274189637
+Budget Used 0.21289412698411553 / 0.9812404206675275
+Measuring Clique ('age', 'education-num')
+Budget Used 0.23041627735317852 / 0.9812404206675275
+Measuring Clique ('age', 'workclass')
+Budget Used 0.2479384277222415 / 0.9812404206675275
+Measuring Clique ('workclass', 'hours-per-week')
+Budget Used 0.2654605780913045 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'race')
+Budget Used 0.28298272846036754 / 0.9812404206675275
+Measuring Clique ('age', 'sex')
+Budget Used 0.30050487882943056 / 0.9812404206675275
+Measuring Clique ('education-num', 'native-country')
+Budget Used 0.31802702919849357 / 0.9812404206675275
+Measuring Clique ('sex', 'income>50K')
+Budget Used 0.3355491795675566 / 0.9812404206675275
+Measuring Clique ('education-num', 'sex')
+Budget Used 0.3530713299366196 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'sex')
+Budget Used 0.3705934803056826 / 0.9812404206675275
+Measuring Clique ('education-num', 'race')
+Budget Used 0.38811563067474564 / 0.9812404206675275
+Measuring Clique ('education-num', 'occupation')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 2.8153996370948184
+Budget Used 0.4582042321509976 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'relationship')
+Budget Used 0.5282928336272495 / 0.9812404206675275
+Measuring Clique ('race', 'hours-per-week')
+Budget Used 0.5983814351035015 / 0.9812404206675275
+Measuring Clique ('age', 'relationship')
+Budget Used 0.6684700365797535 / 0.9812404206675275
+Measuring Clique ('age', 'marital-status')
+Budget Used 0.7385586380560054 / 0.9812404206675275
+Measuring Clique ('relationship', 'hours-per-week')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 1.4076998185474092
+Budget Used 0.9812404206675275 / 0.9812404206675275
+Measuring Clique ('occupation', 'hours-per-week')
+Generating Data...
+Data synthesis done (3635.540704 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(10.000000000001, 1e-09)]
+└─ ApproxDPAccountant[spent=(9.999999999999996, 1e-09), limit=(10.000000000001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.9812404206675275]}
+Average Error:  0.019856128821985494
+Consumed privacy budget (../data/adult.csv): eps=10, delta=1e-09
+
+real	61m2.683s
+user	176m43.105s
+sys	11m5.235s
+Sat Feb 21 11:32:42 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 0.1
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 282756).
+Initial Sigma 1016.8802844468098
+Budget Used 7.306792071840745e-06 / 0.00012034716353620051
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 7.844056194770211e-06 / 0.00012034716353620051
+Measuring Clique ('relationship', 'sex')
+Budget Used 8.381320317699678e-06 / 0.00012034716353620051
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 8.918584440629146e-06 / 0.00012034716353620051
+Measuring Clique ('workclass',)
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 508.4401422234049
+Budget Used 1.1067640932347012e-05 / 0.00012034716353620051
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 1.3216697424064878e-05 / 0.00012034716353620051
+Measuring Clique ('occupation',)
+Budget Used 1.5365753915782745e-05 / 0.00012034716353620051
+Measuring Clique ('sex', 'income>50K')
+Budget Used 1.751481040750061e-05 / 0.00012034716353620051
+Measuring Clique ('workclass',)
+Budget Used 1.9663866899218475e-05 / 0.00012034716353620051
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 2.181292339093634e-05 / 0.00012034716353620051
+Measuring Clique ('age',)
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 254.22007111170245
+Budget Used 3.0409149357807805e-05 / 0.00012034716353620051
+Measuring Clique ('occupation', 'sex')
+Budget Used 3.900537532467927e-05 / 0.00012034716353620051
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 4.760160129155074e-05 / 0.00012034716353620051
+Measuring Clique ('workclass', 'sex')
+Budget Used 5.61978272584222e-05 / 0.00012034716353620051
+Measuring Clique ('fnlwgt',)
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 127.11003555585123
+Budget Used 0.00012034716353620051 / 0.00012034716353620051
+Measuring Clique ('age', 'income>50K')
+Generating Data...
+Data synthesis done (277.820865 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(0.10000000000100001, 1e-09)]
+└─ ApproxDPAccountant[spent=(0.10000000000000028, 1e-09), limit=(0.10000000000100001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.00012034716353620051]}
+Average Error:  0.15066008398670033
+Consumed privacy budget (../data/adult.csv): eps=0.1, delta=1e-09
+
+real	5m0.298s
+user	7m40.091s
+sys	0m31.748s
+Sat Feb 21 11:37:45 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 1.0
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 283136).
+Initial Sigma 102.7764759346315
+Budget Used 0.0007152847382800885 / 0.011781160395201457
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 0.000767879204330095 / 0.011781160395201457
+Measuring Clique ('relationship', 'sex')
+Budget Used 0.0008204736703801015 / 0.011781160395201457
+Measuring Clique ('marital-status', 'income>50K')
+Budget Used 0.000873068136430108 / 0.011781160395201457
+Measuring Clique ('occupation', 'sex')
+Budget Used 0.0009256626024801146 / 0.011781160395201457
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.000978257068530121 / 0.011781160395201457
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 0.0010308515345801275 / 0.011781160395201457
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 0.001083446000630134 / 0.011781160395201457
+Measuring Clique ('race', 'sex')
+Budget Used 0.0011360404666801405 / 0.011781160395201457
+Measuring Clique ('workclass', 'relationship')
+Budget Used 0.001188634932730147 / 0.011781160395201457
+Measuring Clique ('race', 'income>50K')
+Budget Used 0.0012412293987801536 / 0.011781160395201457
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.0012938238648301601 / 0.011781160395201457
+Measuring Clique ('marital-status', 'sex')
+Budget Used 0.0013464183308801666 / 0.011781160395201457
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.0013990127969301732 / 0.011781160395201457
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 0.0014516072629801797 / 0.011781160395201457
+Measuring Clique ('age', 'income>50K')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 51.38823796731575
+Budget Used 0.0016619851271802058 / 0.011781160395201457
+Measuring Clique ('hours-per-week', 'income>50K')
+Budget Used 0.0018723629913802318 / 0.011781160395201457
+Measuring Clique ('education-num', 'marital-status')
+Budget Used 0.0020827408555802577 / 0.011781160395201457
+Measuring Clique ('sex', 'hours-per-week')
+Budget Used 0.002293118719780284 / 0.011781160395201457
+Measuring Clique ('age', 'income>50K')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 25.694118983657876
+Budget Used 0.0031346301765803877 / 0.011781160395201457
+Measuring Clique ('age', 'marital-status')
+Budget Used 0.003976141633380492 / 0.011781160395201457
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.004817653090180596 / 0.011781160395201457
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.005659164546980701 / 0.011781160395201457
+Measuring Clique ('capital-gain', 'income>50K')
+Budget Used 0.006500676003780805 / 0.011781160395201457
+Measuring Clique ('education-num', 'relationship')
+Budget Used 0.007342187460580909 / 0.011781160395201457
+Measuring Clique ('occupation', 'race')
+Budget Used 0.008183698917381013 / 0.011781160395201457
+Measuring Clique ('race', 'native-country')
+Budget Used 0.009025210374181117 / 0.011781160395201457
+Measuring Clique ('relationship', 'race')
+Budget Used 0.009866721830981222 / 0.011781160395201457
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.010708233287781326 / 0.011781160395201457
+Measuring Clique ('workclass', 'relationship')
+Budget Used 0.011781160395201457 / 0.011781160395201457
+Measuring Clique ('age', 'income>50K')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 11.377547121382886
+Generating Data...
+Data synthesis done (944.882626 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(1.000000000001, 1e-09)]
+└─ ApproxDPAccountant[spent=(1.0000000000000016, 1e-09), limit=(1.000000000001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.011781160395201457]}
+Average Error:  0.045111424302735736
+Consumed privacy budget (../data/adult.csv): eps=1, delta=1e-09
+
+real	16m5.965s
+user	26m56.350s
+sys	1m17.790s
+Sat Feb 21 11:53:53 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 10.0
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 283566).
+Initial Sigma 11.261598548379274
+Budget Used 0.05957531125481417 / 0.9812404206675275
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 0.06395584884707992 / 0.9812404206675275
+Measuring Clique ('relationship', 'sex')
+Budget Used 0.06833638643934567 / 0.9812404206675275
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.07271692403161142 / 0.9812404206675275
+Measuring Clique ('age', 'marital-status')
+Budget Used 0.07709746162387718 / 0.9812404206675275
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.08147799921614293 / 0.9812404206675275
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 0.08585853680840869 / 0.9812404206675275
+Measuring Clique ('occupation', 'sex')
+Budget Used 0.09023907440067444 / 0.9812404206675275
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 0.0946196119929402 / 0.9812404206675275
+Measuring Clique ('sex', 'hours-per-week')
+Budget Used 0.09900014958520595 / 0.9812404206675275
+Measuring Clique ('education-num', 'relationship')
+Budget Used 0.1033806871774717 / 0.9812404206675275
+Measuring Clique ('hours-per-week', 'income>50K')
+Budget Used 0.10776122476973746 / 0.9812404206675275
+Measuring Clique ('marital-status', 'occupation')
+Budget Used 0.11214176236200321 / 0.9812404206675275
+Measuring Clique ('capital-gain', 'income>50K')
+Budget Used 0.11652229995426897 / 0.9812404206675275
+Measuring Clique ('age', 'relationship')
+Budget Used 0.12090283754653472 / 0.9812404206675275
+Measuring Clique ('workclass', 'relationship')
+Budget Used 0.12528337513880047 / 0.9812404206675275
+Measuring Clique ('age', 'income>50K')
+Budget Used 0.12966391273106623 / 0.9812404206675275
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 0.13404445032333198 / 0.9812404206675275
+Measuring Clique ('relationship', 'race')
+Budget Used 0.13842498791559774 / 0.9812404206675275
+Measuring Clique ('race', 'native-country')
+Budget Used 0.1428055255078635 / 0.9812404206675275
+Measuring Clique ('occupation', 'race')
+Budget Used 0.14718606310012924 / 0.9812404206675275
+Measuring Clique ('relationship', 'hours-per-week')
+Budget Used 0.151566600692395 / 0.9812404206675275
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.15594713828466075 / 0.9812404206675275
+Measuring Clique ('marital-status', 'sex')
+Budget Used 0.1603276758769265 / 0.9812404206675275
+Measuring Clique ('education-num', 'marital-status')
+Budget Used 0.16470821346919226 / 0.9812404206675275
+Measuring Clique ('capital-loss', 'income>50K')
+Budget Used 0.16908875106145801 / 0.9812404206675275
+Measuring Clique ('marital-status', 'race')
+Budget Used 0.17346928865372377 / 0.9812404206675275
+Measuring Clique ('workclass', 'education-num')
+Budget Used 0.17784982624598952 / 0.9812404206675275
+Measuring Clique ('workclass', 'income>50K')
+Budget Used 0.18223036383825528 / 0.9812404206675275
+Measuring Clique ('workclass', 'race')
+Budget Used 0.18661090143052103 / 0.9812404206675275
+Measuring Clique ('workclass', 'sex')
+Budget Used 0.19099143902278679 / 0.9812404206675275
+Measuring Clique ('workclass', 'marital-status')
+Budget Used 0.19537197661505254 / 0.9812404206675275
+Measuring Clique ('occupation', 'hours-per-week')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 5.630799274189637
+Budget Used 0.21289412698411553 / 0.9812404206675275
+Measuring Clique ('age', 'education-num')
+Budget Used 0.23041627735317852 / 0.9812404206675275
+Measuring Clique ('age', 'workclass')
+Budget Used 0.2479384277222415 / 0.9812404206675275
+Measuring Clique ('workclass', 'hours-per-week')
+Budget Used 0.2654605780913045 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'race')
+Budget Used 0.28298272846036754 / 0.9812404206675275
+Measuring Clique ('age', 'sex')
+Budget Used 0.30050487882943056 / 0.9812404206675275
+Measuring Clique ('education-num', 'native-country')
+Budget Used 0.31802702919849357 / 0.9812404206675275
+Measuring Clique ('education-num', 'race')
+Budget Used 0.3355491795675566 / 0.9812404206675275
+Measuring Clique ('education-num', 'sex')
+Budget Used 0.3530713299366196 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'sex')
+Budget Used 0.3705934803056826 / 0.9812404206675275
+Measuring Clique ('sex', 'income>50K')
+Budget Used 0.38811563067474564 / 0.9812404206675275
+Measuring Clique ('education-num', 'occupation')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 2.8153996370948184
+Budget Used 0.4582042321509976 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'relationship')
+Budget Used 0.5282928336272495 / 0.9812404206675275
+Measuring Clique ('race', 'hours-per-week')
+Budget Used 0.5983814351035015 / 0.9812404206675275
+Measuring Clique ('age', 'relationship')
+Budget Used 0.6684700365797535 / 0.9812404206675275
+Measuring Clique ('relationship', 'hours-per-week')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 1.4076998185474092
+Budget Used 0.9812404206675275 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'occupation')
+Generating Data...
+Data synthesis done (3744.950178 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(10.000000000001, 1e-09)]
+└─ ApproxDPAccountant[spent=(9.999999999999996, 1e-09), limit=(10.000000000001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.9812404206675274]}
+Average Error:  0.01975406361976981
+Consumed privacy budget (../data/adult.csv): eps=10, delta=1e-09
+
+real	62m51.039s
+user	157m7.813s
+sys	9m39.283s
+Sat Feb 21 12:56:46 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 0.1
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 284219).
+Initial Sigma 1016.8802844468098
+Budget Used 7.306792071840745e-06 / 0.00012034716353620051
+Measuring Clique ('relationship', 'sex')
+Budget Used 7.844056194770211e-06 / 0.00012034716353620051
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 8.381320317699678e-06 / 0.00012034716353620051
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 8.918584440629146e-06 / 0.00012034716353620051
+Measuring Clique ('race',)
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 508.4401422234049
+Budget Used 1.1067640932347012e-05 / 0.00012034716353620051
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 1.3216697424064878e-05 / 0.00012034716353620051
+Measuring Clique ('marital-status', 'sex')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 254.22007111170245
+Budget Used 2.1812923390936343e-05 / 0.00012034716353620051
+Measuring Clique ('fnlwgt',)
+Budget Used 3.0409149357807805e-05 / 0.00012034716353620051
+Measuring Clique ('age',)
+Budget Used 3.900537532467927e-05 / 0.00012034716353620051
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 4.760160129155074e-05 / 0.00012034716353620051
+Measuring Clique ('occupation', 'sex')
+Budget Used 5.61978272584222e-05 / 0.00012034716353620051
+Measuring Clique ('relationship', 'sex')
+Budget Used 6.479405322529367e-05 / 0.00012034716353620051
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 7.339027919216513e-05 / 0.00012034716353620051
+Measuring Clique ('race', 'sex')
+Budget Used 8.198650515903659e-05 / 0.00012034716353620051
+Measuring Clique ('marital-status', 'relationship')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 127.11003555585123
+Budget Used 0.00012034716353620051 / 0.00012034716353620051
+Measuring Clique ('workclass', 'occupation')
+Generating Data...
+Data synthesis done (278.269884 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(0.10000000000100001, 1e-09)]
+└─ ApproxDPAccountant[spent=(0.1000000000000003, 1e-09), limit=(0.10000000000100001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.00012034716353620052]}
+Average Error:  0.1427129773664241
+Consumed privacy budget (../data/adult.csv): eps=0.1, delta=1e-09
+
+real	5m0.882s
+user	7m47.640s
+sys	0m32.469s
+Sat Feb 21 13:01:50 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 1.0
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 284614).
+Initial Sigma 102.7764759346315
+Budget Used 0.0007152847382800885 / 0.011781160395201457
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 0.000767879204330095 / 0.011781160395201457
+Measuring Clique ('relationship', 'sex')
+Budget Used 0.0008204736703801015 / 0.011781160395201457
+Measuring Clique ('marital-status', 'income>50K')
+Budget Used 0.000873068136430108 / 0.011781160395201457
+Measuring Clique ('occupation', 'sex')
+Budget Used 0.0009256626024801146 / 0.011781160395201457
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 0.000978257068530121 / 0.011781160395201457
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.0010308515345801275 / 0.011781160395201457
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 0.001083446000630134 / 0.011781160395201457
+Measuring Clique ('race', 'sex')
+Budget Used 0.0011360404666801405 / 0.011781160395201457
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.001188634932730147 / 0.011781160395201457
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 0.0012412293987801536 / 0.011781160395201457
+Measuring Clique ('marital-status', 'sex')
+Budget Used 0.0012938238648301601 / 0.011781160395201457
+Measuring Clique ('workclass', 'income>50K')
+Budget Used 0.0013464183308801666 / 0.011781160395201457
+Measuring Clique ('relationship', 'race')
+Budget Used 0.0013990127969301732 / 0.011781160395201457
+Measuring Clique ('age', 'income>50K')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 51.38823796731575
+Budget Used 0.0016093906611301992 / 0.011781160395201457
+Measuring Clique ('hours-per-week', 'income>50K')
+Budget Used 0.0018197685253302253 / 0.011781160395201457
+Measuring Clique ('education-num', 'relationship')
+Budget Used 0.0020301463895302514 / 0.011781160395201457
+Measuring Clique ('workclass', 'relationship')
+Budget Used 0.0022405242537302775 / 0.011781160395201457
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.0024509021179303036 / 0.011781160395201457
+Measuring Clique ('sex', 'hours-per-week')
+Budget Used 0.0026612799821303297 / 0.011781160395201457
+Measuring Clique ('workclass', 'sex')
+Budget Used 0.0028716578463303557 / 0.011781160395201457
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 0.003082035710530382 / 0.011781160395201457
+Measuring Clique ('relationship', 'race')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 25.694118983657876
+Budget Used 0.003923547167330486 / 0.011781160395201457
+Measuring Clique ('age', 'marital-status')
+Budget Used 0.00476505862413059 / 0.011781160395201457
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.005606570080930694 / 0.011781160395201457
+Measuring Clique ('capital-gain', 'income>50K')
+Budget Used 0.006448081537730799 / 0.011781160395201457
+Measuring Clique ('age', 'income>50K')
+Budget Used 0.007289592994530903 / 0.011781160395201457
+Measuring Clique ('race', 'native-country')
+Budget Used 0.008131104451331007 / 0.011781160395201457
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.008972615908131112 / 0.011781160395201457
+Measuring Clique ('education-num', 'marital-status')
+Budget Used 0.009814127364931216 / 0.011781160395201457
+Measuring Clique ('occupation', 'race')
+Budget Used 0.01065563882173132 / 0.011781160395201457
+Measuring Clique ('marital-status', 'race')
+Budget Used 0.011781160395201457 / 0.011781160395201457
+Measuring Clique ('occupation', 'relationship')
+Generating Data...
+Data synthesis done (1035.554299 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(1.000000000001, 1e-09)]
+└─ ApproxDPAccountant[spent=(1.0000000000000018, 1e-09), limit=(1.000000000001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.011781160395201459]}
+Average Error:  0.04359342655993079
+Consumed privacy budget (../data/adult.csv): eps=1, delta=1e-09
+
+real	17m36.980s
+user	30m5.495s
+sys	1m22.520s
+Sat Feb 21 13:19:29 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 10.0
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 285149).
+Initial Sigma 11.261598548379274
+Budget Used 0.05957531125481417 / 0.9812404206675275
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 0.06395584884707992 / 0.9812404206675275
+Measuring Clique ('relationship', 'sex')
+Budget Used 0.06833638643934567 / 0.9812404206675275
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.07271692403161142 / 0.9812404206675275
+Measuring Clique ('age', 'marital-status')
+Budget Used 0.07709746162387718 / 0.9812404206675275
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.08147799921614293 / 0.9812404206675275
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 0.08585853680840869 / 0.9812404206675275
+Measuring Clique ('occupation', 'sex')
+Budget Used 0.09023907440067444 / 0.9812404206675275
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 0.0946196119929402 / 0.9812404206675275
+Measuring Clique ('hours-per-week', 'income>50K')
+Budget Used 0.09900014958520595 / 0.9812404206675275
+Measuring Clique ('education-num', 'relationship')
+Budget Used 0.1033806871774717 / 0.9812404206675275
+Measuring Clique ('sex', 'hours-per-week')
+Budget Used 0.10776122476973746 / 0.9812404206675275
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.11214176236200321 / 0.9812404206675275
+Measuring Clique ('capital-gain', 'income>50K')
+Budget Used 0.11652229995426897 / 0.9812404206675275
+Measuring Clique ('age', 'relationship')
+Budget Used 0.12090283754653472 / 0.9812404206675275
+Measuring Clique ('workclass', 'marital-status')
+Budget Used 0.12528337513880047 / 0.9812404206675275
+Measuring Clique ('age', 'income>50K')
+Budget Used 0.12966391273106623 / 0.9812404206675275
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 0.13404445032333198 / 0.9812404206675275
+Measuring Clique ('relationship', 'race')
+Budget Used 0.13842498791559774 / 0.9812404206675275
+Measuring Clique ('race', 'native-country')
+Budget Used 0.1428055255078635 / 0.9812404206675275
+Measuring Clique ('occupation', 'race')
+Budget Used 0.14718606310012924 / 0.9812404206675275
+Measuring Clique ('relationship', 'hours-per-week')
+Budget Used 0.151566600692395 / 0.9812404206675275
+Measuring Clique ('education-num', 'marital-status')
+Budget Used 0.15594713828466075 / 0.9812404206675275
+Measuring Clique ('marital-status', 'sex')
+Budget Used 0.1603276758769265 / 0.9812404206675275
+Measuring Clique ('workclass', 'education-num')
+Budget Used 0.16470821346919226 / 0.9812404206675275
+Measuring Clique ('capital-loss', 'income>50K')
+Budget Used 0.16908875106145801 / 0.9812404206675275
+Measuring Clique ('workclass', 'sex')
+Budget Used 0.17346928865372377 / 0.9812404206675275
+Measuring Clique ('marital-status', 'race')
+Budget Used 0.17784982624598952 / 0.9812404206675275
+Measuring Clique ('workclass', 'race')
+Budget Used 0.18223036383825528 / 0.9812404206675275
+Measuring Clique ('marital-status', 'occupation')
+Budget Used 0.18661090143052103 / 0.9812404206675275
+Measuring Clique ('workclass', 'income>50K')
+Budget Used 0.19099143902278679 / 0.9812404206675275
+Measuring Clique ('age', 'sex')
+Budget Used 0.19537197661505254 / 0.9812404206675275
+Measuring Clique ('native-country', 'income>50K')
+Budget Used 0.1997525142073183 / 0.9812404206675275
+Measuring Clique ('occupation', 'hours-per-week')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 5.630799274189637
+Budget Used 0.21727466457638128 / 0.9812404206675275
+Measuring Clique ('age', 'education-num')
+Budget Used 0.23479681494544427 / 0.9812404206675275
+Measuring Clique ('workclass', 'hours-per-week')
+Budget Used 0.25231896531450726 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'race')
+Budget Used 0.2698411156835703 / 0.9812404206675275
+Measuring Clique ('age', 'workclass')
+Budget Used 0.2873632660526333 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'sex')
+Budget Used 0.3048854164216963 / 0.9812404206675275
+Measuring Clique ('relationship', 'native-country')
+Budget Used 0.3224075667907593 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'income>50K')
+Budget Used 0.33992971715982234 / 0.9812404206675275
+Measuring Clique ('sex', 'income>50K')
+Budget Used 0.35745186752888536 / 0.9812404206675275
+Measuring Clique ('education-num', 'sex')
+Budget Used 0.3749740178979484 / 0.9812404206675275
+Measuring Clique ('workclass', 'relationship')
+Budget Used 0.3924961682670114 / 0.9812404206675275
+Measuring Clique ('race', 'hours-per-week')
+Budget Used 0.4100183186360744 / 0.9812404206675275
+Measuring Clique ('sex', 'native-country')
+Budget Used 0.4275404690051374 / 0.9812404206675275
+Measuring Clique ('education-num', 'occupation')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 2.8153996370948184
+Budget Used 0.4976290704813894 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'relationship')
+Budget Used 0.5677176719576413 / 0.9812404206675275
+Measuring Clique ('education-num', 'native-country')
+Budget Used 0.6378062734338933 / 0.9812404206675275
+Measuring Clique ('age', 'relationship')
+Budget Used 0.7078948749101452 / 0.9812404206675275
+Measuring Clique ('age', 'marital-status')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 1.4076998185474092
+Budget Used 0.9812404206675276 / 0.9812404206675275
+Measuring Clique ('occupation', 'hours-per-week')
+Generating Data...
+Data synthesis done (4405.684387 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(10.000000000001, 1e-09)]
+└─ ApproxDPAccountant[spent=(9.999999999999996, 1e-09), limit=(10.000000000001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.9812404206675273]}
+Average Error:  0.020038552670435503
+Consumed privacy budget (../data/adult.csv): eps=10, delta=1e-09
+
+real	73m50.486s
+user	158m9.417s
+sys	9m12.252s
+Sat Feb 21 14:33:22 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 0.1
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 285852).
+Initial Sigma 1016.8802844468098
+Budget Used 7.306792071840745e-06 / 0.00012034716353620051
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 7.844056194770211e-06 / 0.00012034716353620051
+Measuring Clique ('relationship', 'sex')
+Budget Used 8.381320317699678e-06 / 0.00012034716353620051
+Measuring Clique ('marital-status', 'income>50K')
+Budget Used 8.918584440629146e-06 / 0.00012034716353620051
+Measuring Clique ('relationship',)
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 508.4401422234049
+Budget Used 1.1067640932347012e-05 / 0.00012034716353620051
+Measuring Clique ('occupation', 'sex')
+Budget Used 1.3216697424064878e-05 / 0.00012034716353620051
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 1.5365753915782745e-05 / 0.00012034716353620051
+Measuring Clique ('age',)
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 254.22007111170245
+Budget Used 2.3961979882654208e-05 / 0.00012034716353620051
+Measuring Clique ('age',)
+Budget Used 3.2558205849525673e-05 / 0.00012034716353620051
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 4.115443181639714e-05 / 0.00012034716353620051
+Measuring Clique ('workclass', 'sex')
+Budget Used 4.9750657783268605e-05 / 0.00012034716353620051
+Measuring Clique ('hours-per-week',)
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 127.11003555585123
+Budget Used 8.413556165075446e-05 / 0.00012034716353620051
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 0.00012034716353620051 / 0.00012034716353620051
+Measuring Clique ('fnlwgt',)
+Generating Data...
+Data synthesis done (251.873746 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(0.10000000000100001, 1e-09)]
+└─ ApproxDPAccountant[spent=(0.10000000000000028, 1e-09), limit=(0.10000000000100001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.00012034716353620051]}
+Average Error:  0.15009151246248342
+Consumed privacy budget (../data/adult.csv): eps=0.1, delta=1e-09
+
+real	4m33.642s
+user	6m51.782s
+sys	0m29.455s
+Sat Feb 21 14:37:58 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 1.0
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 286233).
+Initial Sigma 102.7764759346315
+Budget Used 0.0007152847382800885 / 0.011781160395201457
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 0.000767879204330095 / 0.011781160395201457
+Measuring Clique ('relationship', 'sex')
+Budget Used 0.0008204736703801015 / 0.011781160395201457
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 0.000873068136430108 / 0.011781160395201457
+Measuring Clique ('occupation', 'sex')
+Budget Used 0.0009256626024801146 / 0.011781160395201457
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.000978257068530121 / 0.011781160395201457
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 0.0010308515345801275 / 0.011781160395201457
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 0.001083446000630134 / 0.011781160395201457
+Measuring Clique ('marital-status', 'race')
+Budget Used 0.0011360404666801405 / 0.011781160395201457
+Measuring Clique ('workclass', 'relationship')
+Budget Used 0.001188634932730147 / 0.011781160395201457
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.0012412293987801536 / 0.011781160395201457
+Measuring Clique ('marital-status', 'sex')
+Budget Used 0.0012938238648301601 / 0.011781160395201457
+Measuring Clique ('age', 'income>50K')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 51.38823796731575
+Budget Used 0.0015042017290301862 / 0.011781160395201457
+Measuring Clique ('hours-per-week', 'income>50K')
+Budget Used 0.0017145795932302123 / 0.011781160395201457
+Measuring Clique ('education-num', 'relationship')
+Budget Used 0.0019249574574302384 / 0.011781160395201457
+Measuring Clique ('relationship', 'race')
+Budget Used 0.0021353353216302644 / 0.011781160395201457
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.0023457131858302905 / 0.011781160395201457
+Measuring Clique ('sex', 'hours-per-week')
+Budget Used 0.0025560910500303166 / 0.011781160395201457
+Measuring Clique ('age', 'income>50K')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 25.694118983657876
+Budget Used 0.003397602506830421 / 0.011781160395201457
+Measuring Clique ('age', 'marital-status')
+Budget Used 0.004239113963630525 / 0.011781160395201457
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.00508062542043063 / 0.011781160395201457
+Measuring Clique ('capital-gain', 'income>50K')
+Budget Used 0.005922136877230734 / 0.011781160395201457
+Measuring Clique ('race', 'native-country')
+Budget Used 0.006763648334030838 / 0.011781160395201457
+Measuring Clique ('education-num', 'marital-status')
+Budget Used 0.007605159790830943 / 0.011781160395201457
+Measuring Clique ('occupation', 'race')
+Budget Used 0.008446671247631047 / 0.011781160395201457
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.009288182704431151 / 0.011781160395201457
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.010129694161231256 / 0.011781160395201457
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 0.011781160395201457 / 0.011781160395201457
+Measuring Clique ('age', 'relationship')
+Generating Data...
+Data synthesis done (875.664799 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(1.000000000001, 1e-09)]
+└─ ApproxDPAccountant[spent=(1.0000000000000016, 1e-09), limit=(1.000000000001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.011781160395201457]}
+Average Error:  0.04617430562192409
+Consumed privacy budget (../data/adult.csv): eps=1, delta=1e-09
+
+real	14m57.917s
+user	25m20.665s
+sys	1m11.670s
+Sat Feb 21 14:52:58 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 10.0
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 286647).
+Initial Sigma 11.261598548379274
+Budget Used 0.05957531125481417 / 0.9812404206675275
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 0.06395584884707992 / 0.9812404206675275
+Measuring Clique ('relationship', 'sex')
+Budget Used 0.06833638643934567 / 0.9812404206675275
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.07271692403161142 / 0.9812404206675275
+Measuring Clique ('age', 'marital-status')
+Budget Used 0.07709746162387718 / 0.9812404206675275
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.08147799921614293 / 0.9812404206675275
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 0.08585853680840869 / 0.9812404206675275
+Measuring Clique ('occupation', 'sex')
+Budget Used 0.09023907440067444 / 0.9812404206675275
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 0.0946196119929402 / 0.9812404206675275
+Measuring Clique ('hours-per-week', 'income>50K')
+Budget Used 0.09900014958520595 / 0.9812404206675275
+Measuring Clique ('education-num', 'relationship')
+Budget Used 0.1033806871774717 / 0.9812404206675275
+Measuring Clique ('sex', 'hours-per-week')
+Budget Used 0.10776122476973746 / 0.9812404206675275
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.11214176236200321 / 0.9812404206675275
+Measuring Clique ('age', 'relationship')
+Budget Used 0.11652229995426897 / 0.9812404206675275
+Measuring Clique ('capital-gain', 'income>50K')
+Budget Used 0.12090283754653472 / 0.9812404206675275
+Measuring Clique ('workclass', 'marital-status')
+Budget Used 0.12528337513880047 / 0.9812404206675275
+Measuring Clique ('age', 'income>50K')
+Budget Used 0.12966391273106623 / 0.9812404206675275
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 0.13404445032333198 / 0.9812404206675275
+Measuring Clique ('relationship', 'race')
+Budget Used 0.13842498791559774 / 0.9812404206675275
+Measuring Clique ('race', 'native-country')
+Budget Used 0.1428055255078635 / 0.9812404206675275
+Measuring Clique ('occupation', 'race')
+Budget Used 0.14718606310012924 / 0.9812404206675275
+Measuring Clique ('relationship', 'hours-per-week')
+Budget Used 0.151566600692395 / 0.9812404206675275
+Measuring Clique ('education-num', 'marital-status')
+Budget Used 0.15594713828466075 / 0.9812404206675275
+Measuring Clique ('marital-status', 'sex')
+Budget Used 0.1603276758769265 / 0.9812404206675275
+Measuring Clique ('workclass', 'sex')
+Budget Used 0.16470821346919226 / 0.9812404206675275
+Measuring Clique ('capital-loss', 'income>50K')
+Budget Used 0.16908875106145801 / 0.9812404206675275
+Measuring Clique ('workclass', 'education-num')
+Budget Used 0.17346928865372377 / 0.9812404206675275
+Measuring Clique ('workclass', 'income>50K')
+Budget Used 0.17784982624598952 / 0.9812404206675275
+Measuring Clique ('marital-status', 'race')
+Budget Used 0.18223036383825528 / 0.9812404206675275
+Measuring Clique ('marital-status', 'occupation')
+Budget Used 0.18661090143052103 / 0.9812404206675275
+Measuring Clique ('workclass', 'race')
+Budget Used 0.19099143902278679 / 0.9812404206675275
+Measuring Clique ('age', 'sex')
+Budget Used 0.19537197661505254 / 0.9812404206675275
+Measuring Clique ('occupation', 'hours-per-week')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 5.630799274189637
+Budget Used 0.21289412698411553 / 0.9812404206675275
+Measuring Clique ('age', 'education-num')
+Budget Used 0.23041627735317852 / 0.9812404206675275
+Measuring Clique ('workclass', 'hours-per-week')
+Budget Used 0.2479384277222415 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'race')
+Budget Used 0.2654605780913045 / 0.9812404206675275
+Measuring Clique ('age', 'workclass')
+Budget Used 0.28298272846036754 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'sex')
+Budget Used 0.30050487882943056 / 0.9812404206675275
+Measuring Clique ('native-country', 'income>50K')
+Budget Used 0.31802702919849357 / 0.9812404206675275
+Measuring Clique ('relationship', 'native-country')
+Budget Used 0.3355491795675566 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'income>50K')
+Budget Used 0.3530713299366196 / 0.9812404206675275
+Measuring Clique ('education-num', 'sex')
+Budget Used 0.3705934803056826 / 0.9812404206675275
+Measuring Clique ('age', 'relationship')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 2.8153996370948184
+Budget Used 0.4406820817819346 / 0.9812404206675275
+Measuring Clique ('education-num', 'native-country')
+Budget Used 0.5107706832581865 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'relationship')
+Budget Used 0.5808592847344385 / 0.9812404206675275
+Measuring Clique ('race', 'hours-per-week')
+Budget Used 0.6509478862106904 / 0.9812404206675275
+Measuring Clique ('age', 'marital-status')
+Budget Used 0.7210364876869424 / 0.9812404206675275
+Measuring Clique ('relationship', 'hours-per-week')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 1.4076998185474092
+Budget Used 0.9812404206675276 / 0.9812404206675275
+Measuring Clique ('occupation', 'hours-per-week')
+Generating Data...
+Data synthesis done (3725.728581 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(10.000000000001, 1e-09)]
+└─ ApproxDPAccountant[spent=(9.999999999999996, 1e-09), limit=(10.000000000001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.9812404206675275]}
+Average Error:  0.028389897228048362
+Consumed privacy budget (../data/adult.csv): eps=10, delta=1e-09
+
+real	62m30.091s
+user	126m0.178s
+sys	6m30.189s
+Sat Feb 21 15:55:30 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 0.1
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 287298).
+Initial Sigma 1016.8802844468098
+Budget Used 7.306792071840745e-06 / 0.00012034716353620051
+Measuring Clique ('marital-status', 'sex')
+Budget Used 7.844056194770211e-06 / 0.00012034716353620051
+Measuring Clique ('relationship', 'sex')
+Budget Used 8.381320317699678e-06 / 0.00012034716353620051
+Measuring Clique ('education-num',)
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 508.4401422234049
+Budget Used 1.0530376809417545e-05 / 0.00012034716353620051
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 1.2679433301135411e-05 / 0.00012034716353620051
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 1.4828489792853278e-05 / 0.00012034716353620051
+Measuring Clique ('occupation', 'sex')
+Budget Used 1.6977546284571144e-05 / 0.00012034716353620051
+Measuring Clique ('race', 'sex')
+Budget Used 1.912660277628901e-05 / 0.00012034716353620051
+Measuring Clique ('relationship', 'sex')
+Budget Used 2.1275659268006874e-05 / 0.00012034716353620051
+Measuring Clique ('marital-status',)
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 254.22007111170245
+Budget Used 2.987188523487834e-05 / 0.00012034716353620051
+Measuring Clique ('age',)
+Budget Used 3.8468111201749806e-05 / 0.00012034716353620051
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 4.706433716862127e-05 / 0.00012034716353620051
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 5.566056313549274e-05 / 0.00012034716353620051
+Measuring Clique ('fnlwgt',)
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 127.11003555585123
+Budget Used 0.00012034716353620051 / 0.00012034716353620051
+Measuring Clique ('hours-per-week', 'income>50K')
+Generating Data...
+Data synthesis done (268.433895 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(0.10000000000100001, 1e-09)]
+└─ ApproxDPAccountant[spent=(0.10000000000000027, 1e-09), limit=(0.10000000000100001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.00012034716353620048]}
+Average Error:  0.15014099356812663
+Consumed privacy budget (../data/adult.csv): eps=0.1, delta=1e-09
+
+real	4m50.483s
+user	7m30.641s
+sys	0m31.125s
+Sat Feb 21 16:00:24 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 1.0
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 287678).
+Initial Sigma 102.7764759346315
+Budget Used 0.0007152847382800885 / 0.011781160395201457
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 0.000767879204330095 / 0.011781160395201457
+Measuring Clique ('relationship', 'sex')
+Budget Used 0.0008204736703801015 / 0.011781160395201457
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 0.000873068136430108 / 0.011781160395201457
+Measuring Clique ('occupation', 'sex')
+Budget Used 0.0009256626024801146 / 0.011781160395201457
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.000978257068530121 / 0.011781160395201457
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 0.0010308515345801275 / 0.011781160395201457
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 0.001083446000630134 / 0.011781160395201457
+Measuring Clique ('race', 'sex')
+Budget Used 0.0011360404666801405 / 0.011781160395201457
+Measuring Clique ('workclass', 'sex')
+Budget Used 0.001188634932730147 / 0.011781160395201457
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.0012412293987801536 / 0.011781160395201457
+Measuring Clique ('marital-status', 'sex')
+Budget Used 0.0012938238648301601 / 0.011781160395201457
+Measuring Clique ('race', 'income>50K')
+Budget Used 0.0013464183308801666 / 0.011781160395201457
+Measuring Clique ('sex', 'income>50K')
+Budget Used 0.0013990127969301732 / 0.011781160395201457
+Measuring Clique ('relationship', 'race')
+Budget Used 0.0014516072629801797 / 0.011781160395201457
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.0015042017290301862 / 0.011781160395201457
+Measuring Clique ('workclass', 'relationship')
+Budget Used 0.0015567961950801927 / 0.011781160395201457
+Measuring Clique ('workclass', 'income>50K')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 51.38823796731575
+Budget Used 0.0017671740592802188 / 0.011781160395201457
+Measuring Clique ('age', 'income>50K')
+Budget Used 0.0019775519234802447 / 0.011781160395201457
+Measuring Clique ('hours-per-week', 'income>50K')
+Budget Used 0.0021879297876802708 / 0.011781160395201457
+Measuring Clique ('education-num', 'relationship')
+Budget Used 0.002398307651880297 / 0.011781160395201457
+Measuring Clique ('education-num', 'occupation')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 25.694118983657876
+Budget Used 0.003239819108680401 / 0.011781160395201457
+Measuring Clique ('age', 'marital-status')
+Budget Used 0.0040813305654805055 / 0.011781160395201457
+Measuring Clique ('sex', 'hours-per-week')
+Budget Used 0.00492284202228061 / 0.011781160395201457
+Measuring Clique ('capital-gain', 'income>50K')
+Budget Used 0.005764353479080714 / 0.011781160395201457
+Measuring Clique ('race', 'native-country')
+Budget Used 0.0066058649358808185 / 0.011781160395201457
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.007447376392680923 / 0.011781160395201457
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.008288887849481027 / 0.011781160395201457
+Measuring Clique ('education-num', 'marital-status')
+Budget Used 0.009130399306281132 / 0.011781160395201457
+Measuring Clique ('occupation', 'race')
+Budget Used 0.009971910763081236 / 0.011781160395201457
+Measuring Clique ('education-num', 'occupation')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 12.847059491828938
+Budget Used 0.011781160395201457 / 0.011781160395201457
+Measuring Clique ('age', 'relationship')
+Generating Data...
+Data synthesis done (971.305445 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(1.000000000001, 1e-09)]
+└─ ApproxDPAccountant[spent=(1.0000000000000016, 1e-09), limit=(1.000000000001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.011781160395201457]}
+Average Error:  0.04479655548787302
+Consumed privacy budget (../data/adult.csv): eps=1, delta=1e-09
+
+real	16m33.986s
+user	28m23.770s
+sys	1m19.133s
+Sat Feb 21 16:17:00 JST 2026
+--------------------------------------------------------------------------------
+dataset              : ../data/adult.csv
+degree               : 2
+delta                : 1e-09
+domain               : ../data/adult-domain-pj.json
+epsilon              : 10.0
+host                 : localhost
+max_cells            : 10000
+max_iters            : 1000
+max_model_size       : 80
+noise                : laplace
+num_marginals        : None
+port                 : 12345
+remote               : True
+save                 : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 288117).
+Initial Sigma 11.261598548379274
+Budget Used 0.05957531125481417 / 0.9812404206675275
+Measuring Clique ('marital-status', 'relationship')
+Budget Used 0.06395584884707992 / 0.9812404206675275
+Measuring Clique ('relationship', 'sex')
+Budget Used 0.06833638643934567 / 0.9812404206675275
+Measuring Clique ('education-num', 'occupation')
+Budget Used 0.07271692403161142 / 0.9812404206675275
+Measuring Clique ('age', 'marital-status')
+Budget Used 0.07709746162387718 / 0.9812404206675275
+Measuring Clique ('workclass', 'occupation')
+Budget Used 0.08147799921614293 / 0.9812404206675275
+Measuring Clique ('relationship', 'income>50K')
+Budget Used 0.08585853680840869 / 0.9812404206675275
+Measuring Clique ('occupation', 'sex')
+Budget Used 0.09023907440067444 / 0.9812404206675275
+Measuring Clique ('occupation', 'income>50K')
+Budget Used 0.0946196119929402 / 0.9812404206675275
+Measuring Clique ('hours-per-week', 'income>50K')
+Budget Used 0.09900014958520595 / 0.9812404206675275
+Measuring Clique ('education-num', 'relationship')
+Budget Used 0.1033806871774717 / 0.9812404206675275
+Measuring Clique ('sex', 'hours-per-week')
+Budget Used 0.10776122476973746 / 0.9812404206675275
+Measuring Clique ('marital-status', 'occupation')
+Budget Used 0.11214176236200321 / 0.9812404206675275
+Measuring Clique ('capital-gain', 'income>50K')
+Budget Used 0.11652229995426897 / 0.9812404206675275
+Measuring Clique ('age', 'relationship')
+Budget Used 0.12090283754653472 / 0.9812404206675275
+Measuring Clique ('workclass', 'relationship')
+Budget Used 0.12528337513880047 / 0.9812404206675275
+Measuring Clique ('age', 'income>50K')
+Budget Used 0.12966391273106623 / 0.9812404206675275
+Measuring Clique ('education-num', 'income>50K')
+Budget Used 0.13404445032333198 / 0.9812404206675275
+Measuring Clique ('relationship', 'race')
+Budget Used 0.13842498791559774 / 0.9812404206675275
+Measuring Clique ('race', 'native-country')
+Budget Used 0.1428055255078635 / 0.9812404206675275
+Measuring Clique ('occupation', 'race')
+Budget Used 0.14718606310012924 / 0.9812404206675275
+Measuring Clique ('relationship', 'hours-per-week')
+Budget Used 0.151566600692395 / 0.9812404206675275
+Measuring Clique ('occupation', 'relationship')
+Budget Used 0.15594713828466075 / 0.9812404206675275
+Measuring Clique ('marital-status', 'sex')
+Budget Used 0.1603276758769265 / 0.9812404206675275
+Measuring Clique ('education-num', 'marital-status')
+Budget Used 0.16470821346919226 / 0.9812404206675275
+Measuring Clique ('workclass', 'education-num')
+Budget Used 0.16908875106145801 / 0.9812404206675275
+Measuring Clique ('capital-loss', 'income>50K')
+Budget Used 0.17346928865372377 / 0.9812404206675275
+Measuring Clique ('marital-status', 'race')
+Budget Used 0.17784982624598952 / 0.9812404206675275
+Measuring Clique ('workclass', 'income>50K')
+Budget Used 0.18223036383825528 / 0.9812404206675275
+Measuring Clique ('workclass', 'race')
+Budget Used 0.18661090143052103 / 0.9812404206675275
+Measuring Clique ('workclass', 'marital-status')
+Budget Used 0.19099143902278679 / 0.9812404206675275
+Measuring Clique ('workclass', 'sex')
+Budget Used 0.19537197661505254 / 0.9812404206675275
+Measuring Clique ('sex', 'income>50K')
+Budget Used 0.1997525142073183 / 0.9812404206675275
+Measuring Clique ('occupation', 'hours-per-week')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 5.630799274189637
+Budget Used 0.21727466457638128 / 0.9812404206675275
+Measuring Clique ('age', 'education-num')
+Budget Used 0.23479681494544427 / 0.9812404206675275
+Measuring Clique ('age', 'workclass')
+Budget Used 0.25231896531450726 / 0.9812404206675275
+Measuring Clique ('workclass', 'hours-per-week')
+Budget Used 0.2698411156835703 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'race')
+Budget Used 0.2873632660526333 / 0.9812404206675275
+Measuring Clique ('education-num', 'native-country')
+Budget Used 0.3048854164216963 / 0.9812404206675275
+Measuring Clique ('age', 'sex')
+Budget Used 0.3224075667907593 / 0.9812404206675275
+Measuring Clique ('education-num', 'race')
+Budget Used 0.33992971715982234 / 0.9812404206675275
+Measuring Clique ('education-num', 'sex')
+Budget Used 0.35745186752888536 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'sex')
+Budget Used 0.3749740178979484 / 0.9812404206675275
+Measuring Clique ('relationship', 'native-country')
+Budget Used 0.3924961682670114 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'relationship')
+Budget Used 0.4100183186360744 / 0.9812404206675275
+Measuring Clique ('fnlwgt', 'income>50K')
+Budget Used 0.4275404690051374 / 0.9812404206675275
+Measuring Clique ('race', 'sex')
+Budget Used 0.44506261937420044 / 0.9812404206675275
+Measuring Clique ('education-num', 'occupation')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 2.8153996370948184
+Budget Used 0.5151512208504524 / 0.9812404206675275
+Measuring Clique ('age', 'relationship')
+Budget Used 0.5852398223267044 / 0.9812404206675275
+Measuring Clique ('race', 'hours-per-week')
+Budget Used 0.6553284238029563 / 0.9812404206675275
+Measuring Clique ('age', 'marital-status')
+(!!!!!!!!!!!!!!!!!!!!!!) Reducing sigma 1.4076998185474092
+Budget Used 0.9812404206675274 / 0.9812404206675275
+Measuring Clique ('occupation', 'hours-per-week')
+Generating Data...
+Data synthesis done (4075.124790 s).
+{'../data/adult.csv': ApproxDPAccountant[spent=(10.000000000001, 1e-09)]
+└─ ApproxDPAccountant[spent=(9.999999999999996, 1e-09), limit=(10.000000000001, 1e-09), prepaid=True]
+   └─ zCDPAccountant[spent=0.9812404206675273]}
+Average Error:  0.019727414693320434
+Consumed privacy budget (../data/adult.csv): eps=10, delta=1e-09
+
+real	68m21.554s
+user	168m38.576s
+sys	10m35.136s

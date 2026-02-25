@@ -1,0 +1,244 @@
+
+Sat Feb 21 21:36:11 JST 2026
+--------------------------------------------------------------------------------
+seed              : 0
+hidden_dim        : 1000
+pca_dim           : 60
+num_steps         : 30000
+lot_size          : 600
+lr_begin          : 0.1
+lr_end            : 0.052
+lr_decay_epochs   : 10
+clip_norm         : 4.0
+pca_sigma         : 7.0
+sgd_sigma         : 4.0
+eps               : 2.0
+delta             : 1e-05
+rdp_orders        : 2,3,4,5,6,7,8,9,10,12,14,16,20,24,32,48,64,96,128
+remote            : True
+host              : localhost
+port              : 12345
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 290169).
+[init] loss=2.6167 acc=0.0944 eps=0.6979
+epoch=000 step=00100 loss=0.4766 acc=0.8568 eps=0.7084 time=43.0s
+epoch=001 step=00200 loss=0.3879 acc=0.8818 eps=0.7190 time=43.1s
+epoch=002 step=00300 loss=0.3614 acc=0.8950 eps=0.7295 time=42.8s
+epoch=003 step=00400 loss=0.3495 acc=0.8993 eps=0.7400 time=42.6s
+epoch=004 step=00500 loss=0.3423 acc=0.9035 eps=0.7505 time=42.7s
+epoch=005 step=00600 loss=0.3350 acc=0.9065 eps=0.7611 time=42.9s
+epoch=006 step=00700 loss=0.3243 acc=0.9102 eps=0.7716 time=42.8s
+epoch=007 step=00800 loss=0.3167 acc=0.9116 eps=0.7821 time=42.9s
+epoch=008 step=00900 loss=0.3112 acc=0.9133 eps=0.7927 time=42.9s
+epoch=009 step=01000 loss=0.3059 acc=0.9149 eps=0.8032 time=42.7s
+epoch=010 step=01100 loss=0.3046 acc=0.9147 eps=0.8137 time=42.7s
+epoch=011 step=01200 loss=0.3013 acc=0.9168 eps=0.8242 time=42.8s
+epoch=012 step=01300 loss=0.2997 acc=0.9169 eps=0.8348 time=42.7s
+epoch=013 step=01400 loss=0.2961 acc=0.9183 eps=0.8453 time=42.6s
+epoch=014 step=01500 loss=0.2964 acc=0.9188 eps=0.8558 time=42.8s
+epoch=015 step=01600 loss=0.2962 acc=0.9181 eps=0.8663 time=42.7s
+epoch=016 step=01700 loss=0.2933 acc=0.9191 eps=0.8769 time=42.3s
+epoch=017 step=01800 loss=0.2920 acc=0.9203 eps=0.8868 time=42.8s
+epoch=018 step=01900 loss=0.2874 acc=0.9218 eps=0.8947 time=43.0s
+epoch=019 step=02000 loss=0.2862 acc=0.9219 eps=0.9025 time=42.7s
+epoch=020 step=02100 loss=0.2876 acc=0.9222 eps=0.9104 time=42.7s
+epoch=021 step=02200 loss=0.2827 acc=0.9247 eps=0.9182 time=43.1s
+epoch=022 step=02300 loss=0.2807 acc=0.9249 eps=0.9261 time=42.6s
+epoch=023 step=02400 loss=0.2803 acc=0.9247 eps=0.9339 time=42.9s
+epoch=024 step=02500 loss=0.2776 acc=0.9254 eps=0.9418 time=42.7s
+epoch=025 step=02600 loss=0.2761 acc=0.9252 eps=0.9496 time=42.8s
+epoch=026 step=02700 loss=0.2784 acc=0.9270 eps=0.9575 time=42.7s
+epoch=027 step=02800 loss=0.2783 acc=0.9264 eps=0.9653 time=42.6s
+epoch=028 step=02900 loss=0.2731 acc=0.9291 eps=0.9732 time=42.7s
+epoch=029 step=03000 loss=0.2713 acc=0.9271 eps=0.9810 time=43.0s
+epoch=030 step=03100 loss=0.2702 acc=0.9282 eps=0.9889 time=42.8s
+epoch=031 step=03200 loss=0.2716 acc=0.9279 eps=0.9967 time=42.6s
+epoch=032 step=03300 loss=0.2690 acc=0.9304 eps=1.0046 time=43.0s
+epoch=033 step=03400 loss=0.2697 acc=0.9296 eps=1.0124 time=42.5s
+epoch=034 step=03500 loss=0.2700 acc=0.9295 eps=1.0203 time=42.9s
+epoch=035 step=03600 loss=0.2696 acc=0.9300 eps=1.0281 time=42.7s
+epoch=036 step=03700 loss=0.2687 acc=0.9296 eps=1.0360 time=42.8s
+epoch=037 step=03800 loss=0.2683 acc=0.9311 eps=1.0439 time=42.9s
+epoch=038 step=03900 loss=0.2693 acc=0.9302 eps=1.0517 time=42.6s
+epoch=039 step=04000 loss=0.2661 acc=0.9312 eps=1.0596 time=42.9s
+epoch=040 step=04100 loss=0.2707 acc=0.9313 eps=1.0674 time=43.0s
+epoch=041 step=04200 loss=0.2691 acc=0.9315 eps=1.0753 time=42.9s
+epoch=042 step=04300 loss=0.2716 acc=0.9310 eps=1.0831 time=42.6s
+epoch=043 step=04400 loss=0.2695 acc=0.9329 eps=1.0910 time=42.6s
+epoch=044 step=04500 loss=0.2709 acc=0.9330 eps=1.0988 time=42.8s
+epoch=045 step=04600 loss=0.2664 acc=0.9325 eps=1.1067 time=42.6s
+epoch=046 step=04700 loss=0.2664 acc=0.9326 eps=1.1145 time=42.8s
+epoch=047 step=04800 loss=0.2678 acc=0.9310 eps=1.1224 time=42.8s
+epoch=048 step=04900 loss=0.2680 acc=0.9322 eps=1.1298 time=43.0s
+epoch=049 step=05000 loss=0.2646 acc=0.9330 eps=1.1363 time=42.7s
+epoch=050 step=05100 loss=0.2664 acc=0.9330 eps=1.1429 time=42.8s
+epoch=051 step=05200 loss=0.2621 acc=0.9357 eps=1.1494 time=42.9s
+epoch=052 step=05300 loss=0.2701 acc=0.9342 eps=1.1559 time=42.8s
+epoch=053 step=05400 loss=0.2718 acc=0.9309 eps=1.1624 time=42.8s
+epoch=054 step=05500 loss=0.2694 acc=0.9310 eps=1.1690 time=42.6s
+epoch=055 step=05600 loss=0.2689 acc=0.9323 eps=1.1755 time=42.7s
+epoch=056 step=05700 loss=0.2689 acc=0.9325 eps=1.1820 time=42.4s
+epoch=057 step=05800 loss=0.2713 acc=0.9324 eps=1.1886 time=42.9s
+epoch=058 step=05900 loss=0.2697 acc=0.9327 eps=1.1951 time=42.8s
+epoch=059 step=06000 loss=0.2706 acc=0.9345 eps=1.2016 time=42.7s
+epoch=060 step=06100 loss=0.2676 acc=0.9340 eps=1.2081 time=42.8s
+epoch=061 step=06200 loss=0.2647 acc=0.9344 eps=1.2147 time=42.7s
+epoch=062 step=06300 loss=0.2601 acc=0.9357 eps=1.2212 time=43.0s
+epoch=063 step=06400 loss=0.2609 acc=0.9350 eps=1.2277 time=42.6s
+epoch=064 step=06500 loss=0.2610 acc=0.9361 eps=1.2342 time=43.0s
+epoch=065 step=06600 loss=0.2614 acc=0.9346 eps=1.2408 time=42.9s
+epoch=066 step=06700 loss=0.2624 acc=0.9352 eps=1.2473 time=42.8s
+epoch=067 step=06800 loss=0.2584 acc=0.9358 eps=1.2538 time=42.8s
+epoch=068 step=06900 loss=0.2607 acc=0.9347 eps=1.2603 time=42.8s
+epoch=069 step=07000 loss=0.2573 acc=0.9368 eps=1.2669 time=42.7s
+epoch=070 step=07100 loss=0.2562 acc=0.9368 eps=1.2734 time=42.6s
+epoch=071 step=07200 loss=0.2579 acc=0.9359 eps=1.2799 time=42.8s
+epoch=072 step=07300 loss=0.2566 acc=0.9367 eps=1.2864 time=42.7s
+epoch=073 step=07400 loss=0.2552 acc=0.9378 eps=1.2930 time=42.7s
+epoch=074 step=07500 loss=0.2572 acc=0.9368 eps=1.2995 time=42.8s
+epoch=075 step=07600 loss=0.2560 acc=0.9371 eps=1.3060 time=43.1s
+epoch=076 step=07700 loss=0.2531 acc=0.9369 eps=1.3126 time=42.7s
+epoch=077 step=07800 loss=0.2527 acc=0.9373 eps=1.3191 time=42.7s
+epoch=078 step=07900 loss=0.2502 acc=0.9392 eps=1.3256 time=42.9s
+epoch=079 step=08000 loss=0.2537 acc=0.9383 eps=1.3321 time=42.7s
+epoch=080 step=08100 loss=0.2541 acc=0.9381 eps=1.3387 time=42.8s
+epoch=081 step=08200 loss=0.2499 acc=0.9387 eps=1.3452 time=42.9s
+epoch=082 step=08300 loss=0.2509 acc=0.9390 eps=1.3517 time=42.8s
+epoch=083 step=08400 loss=0.2491 acc=0.9397 eps=1.3582 time=42.7s
+epoch=084 step=08500 loss=0.2542 acc=0.9402 eps=1.3648 time=42.8s
+epoch=085 step=08600 loss=0.2539 acc=0.9401 eps=1.3713 time=42.7s
+epoch=086 step=08700 loss=0.2557 acc=0.9392 eps=1.3778 time=42.7s
+epoch=087 step=08800 loss=0.2557 acc=0.9403 eps=1.3843 time=42.9s
+epoch=088 step=08900 loss=0.2552 acc=0.9392 eps=1.3909 time=43.0s
+epoch=089 step=09000 loss=0.2566 acc=0.9381 eps=1.3974 time=43.1s
+epoch=090 step=09100 loss=0.2592 acc=0.9378 eps=1.4039 time=42.8s
+epoch=091 step=09200 loss=0.2635 acc=0.9375 eps=1.4099 time=42.9s
+epoch=092 step=09300 loss=0.2669 acc=0.9378 eps=1.4151 time=43.0s
+epoch=093 step=09400 loss=0.2634 acc=0.9381 eps=1.4203 time=42.6s
+epoch=094 step=09500 loss=0.2602 acc=0.9383 eps=1.4255 time=42.9s
+epoch=095 step=09600 loss=0.2650 acc=0.9382 eps=1.4307 time=42.8s
+epoch=096 step=09700 loss=0.2612 acc=0.9394 eps=1.4359 time=43.0s
+epoch=097 step=09800 loss=0.2630 acc=0.9391 eps=1.4411 time=43.0s
+epoch=098 step=09900 loss=0.2595 acc=0.9386 eps=1.4463 time=42.9s
+epoch=099 step=10000 loss=0.2582 acc=0.9390 eps=1.4515 time=42.9s
+epoch=100 step=10100 loss=0.2592 acc=0.9409 eps=1.4567 time=42.6s
+epoch=101 step=10200 loss=0.2595 acc=0.9387 eps=1.4619 time=42.7s
+epoch=102 step=10300 loss=0.2615 acc=0.9376 eps=1.4671 time=42.7s
+epoch=103 step=10400 loss=0.2577 acc=0.9378 eps=1.4723 time=42.7s
+epoch=104 step=10500 loss=0.2604 acc=0.9388 eps=1.4776 time=42.8s
+epoch=105 step=10600 loss=0.2596 acc=0.9374 eps=1.4828 time=42.9s
+epoch=106 step=10700 loss=0.2564 acc=0.9376 eps=1.4880 time=42.9s
+epoch=107 step=10800 loss=0.2582 acc=0.9382 eps=1.4932 time=43.3s
+epoch=108 step=10900 loss=0.2586 acc=0.9380 eps=1.4984 time=42.8s
+epoch=109 step=11000 loss=0.2575 acc=0.9382 eps=1.5036 time=43.0s
+epoch=110 step=11100 loss=0.2561 acc=0.9386 eps=1.5088 time=42.8s
+epoch=111 step=11200 loss=0.2548 acc=0.9382 eps=1.5140 time=42.9s
+epoch=112 step=11300 loss=0.2575 acc=0.9374 eps=1.5192 time=42.5s
+epoch=113 step=11400 loss=0.2593 acc=0.9390 eps=1.5244 time=42.8s
+epoch=114 step=11500 loss=0.2638 acc=0.9386 eps=1.5296 time=42.6s
+epoch=115 step=11600 loss=0.2602 acc=0.9379 eps=1.5348 time=42.8s
+epoch=116 step=11700 loss=0.2576 acc=0.9377 eps=1.5400 time=43.1s
+epoch=117 step=11800 loss=0.2574 acc=0.9389 eps=1.5452 time=42.7s
+epoch=118 step=11900 loss=0.2586 acc=0.9408 eps=1.5505 time=43.0s
+epoch=119 step=12000 loss=0.2579 acc=0.9395 eps=1.5557 time=42.7s
+epoch=120 step=12100 loss=0.2556 acc=0.9411 eps=1.5609 time=42.7s
+epoch=121 step=12200 loss=0.2564 acc=0.9410 eps=1.5661 time=42.7s
+epoch=122 step=12300 loss=0.2546 acc=0.9405 eps=1.5713 time=42.6s
+epoch=123 step=12400 loss=0.2572 acc=0.9399 eps=1.5765 time=42.7s
+epoch=124 step=12500 loss=0.2573 acc=0.9394 eps=1.5817 time=42.7s
+epoch=125 step=12600 loss=0.2578 acc=0.9414 eps=1.5869 time=42.5s
+epoch=126 step=12700 loss=0.2584 acc=0.9416 eps=1.5921 time=42.7s
+epoch=127 step=12800 loss=0.2567 acc=0.9404 eps=1.5973 time=42.7s
+epoch=128 step=12900 loss=0.2612 acc=0.9416 eps=1.6025 time=43.0s
+epoch=129 step=13000 loss=0.2632 acc=0.9404 eps=1.6077 time=42.6s
+epoch=130 step=13100 loss=0.2629 acc=0.9402 eps=1.6129 time=42.8s
+epoch=131 step=13200 loss=0.2636 acc=0.9406 eps=1.6181 time=42.6s
+epoch=132 step=13300 loss=0.2675 acc=0.9406 eps=1.6234 time=43.0s
+epoch=133 step=13400 loss=0.2639 acc=0.9416 eps=1.6286 time=42.5s
+epoch=134 step=13500 loss=0.2637 acc=0.9421 eps=1.6338 time=43.1s
+epoch=135 step=13600 loss=0.2616 acc=0.9413 eps=1.6390 time=42.6s
+epoch=136 step=13700 loss=0.2599 acc=0.9412 eps=1.6442 time=42.9s
+epoch=137 step=13800 loss=0.2619 acc=0.9413 eps=1.6494 time=42.6s
+epoch=138 step=13900 loss=0.2617 acc=0.9404 eps=1.6546 time=42.8s
+epoch=139 step=14000 loss=0.2609 acc=0.9400 eps=1.6598 time=42.6s
+epoch=140 step=14100 loss=0.2582 acc=0.9421 eps=1.6650 time=42.6s
+epoch=141 step=14200 loss=0.2584 acc=0.9416 eps=1.6702 time=43.1s
+epoch=142 step=14300 loss=0.2605 acc=0.9414 eps=1.6754 time=42.7s
+epoch=143 step=14400 loss=0.2594 acc=0.9418 eps=1.6806 time=42.8s
+epoch=144 step=14500 loss=0.2618 acc=0.9411 eps=1.6858 time=42.8s
+epoch=145 step=14600 loss=0.2636 acc=0.9416 eps=1.6910 time=42.9s
+epoch=146 step=14700 loss=0.2661 acc=0.9401 eps=1.6963 time=42.6s
+epoch=147 step=14800 loss=0.2720 acc=0.9401 eps=1.7015 time=42.7s
+epoch=148 step=14900 loss=0.2675 acc=0.9414 eps=1.7065 time=42.8s
+epoch=149 step=15000 loss=0.2692 acc=0.9410 eps=1.7110 time=43.0s
+epoch=150 step=15100 loss=0.2695 acc=0.9409 eps=1.7156 time=42.9s
+epoch=151 step=15200 loss=0.2690 acc=0.9400 eps=1.7201 time=43.0s
+epoch=152 step=15300 loss=0.2699 acc=0.9404 eps=1.7247 time=43.2s
+epoch=153 step=15400 loss=0.2698 acc=0.9415 eps=1.7292 time=42.6s
+epoch=154 step=15500 loss=0.2711 acc=0.9402 eps=1.7338 time=42.8s
+epoch=155 step=15600 loss=0.2681 acc=0.9408 eps=1.7383 time=42.6s
+epoch=156 step=15700 loss=0.2617 acc=0.9418 eps=1.7429 time=42.6s
+epoch=157 step=15800 loss=0.2620 acc=0.9427 eps=1.7474 time=42.7s
+epoch=158 step=15900 loss=0.2639 acc=0.9415 eps=1.7520 time=42.9s
+epoch=159 step=16000 loss=0.2684 acc=0.9416 eps=1.7565 time=42.9s
+epoch=160 step=16100 loss=0.2641 acc=0.9427 eps=1.7611 time=43.3s
+epoch=161 step=16200 loss=0.2679 acc=0.9420 eps=1.7656 time=42.8s
+epoch=162 step=16300 loss=0.2672 acc=0.9418 eps=1.7702 time=43.1s
+epoch=163 step=16400 loss=0.2657 acc=0.9431 eps=1.7747 time=42.8s
+epoch=164 step=16500 loss=0.2695 acc=0.9423 eps=1.7793 time=42.6s
+epoch=165 step=16600 loss=0.2724 acc=0.9417 eps=1.7838 time=42.7s
+epoch=166 step=16700 loss=0.2698 acc=0.9424 eps=1.7884 time=42.9s
+epoch=167 step=16800 loss=0.2752 acc=0.9407 eps=1.7929 time=42.5s
+epoch=168 step=16900 loss=0.2726 acc=0.9408 eps=1.7975 time=42.8s
+epoch=169 step=17000 loss=0.2781 acc=0.9387 eps=1.8020 time=42.7s
+epoch=170 step=17100 loss=0.2762 acc=0.9388 eps=1.8066 time=42.7s
+epoch=171 step=17200 loss=0.2706 acc=0.9391 eps=1.8111 time=43.0s
+epoch=172 step=17300 loss=0.2705 acc=0.9393 eps=1.8157 time=42.8s
+epoch=173 step=17400 loss=0.2707 acc=0.9390 eps=1.8202 time=42.8s
+epoch=174 step=17500 loss=0.2741 acc=0.9388 eps=1.8248 time=43.1s
+epoch=175 step=17600 loss=0.2695 acc=0.9387 eps=1.8293 time=43.0s
+epoch=176 step=17700 loss=0.2734 acc=0.9405 eps=1.8339 time=42.7s
+epoch=177 step=17800 loss=0.2691 acc=0.9412 eps=1.8384 time=42.9s
+epoch=178 step=17900 loss=0.2673 acc=0.9410 eps=1.8430 time=42.7s
+epoch=179 step=18000 loss=0.2663 acc=0.9411 eps=1.8475 time=43.0s
+epoch=180 step=18100 loss=0.2678 acc=0.9406 eps=1.8521 time=43.0s
+epoch=181 step=18200 loss=0.2698 acc=0.9408 eps=1.8566 time=42.6s
+epoch=182 step=18300 loss=0.2713 acc=0.9409 eps=1.8612 time=43.1s
+epoch=183 step=18400 loss=0.2728 acc=0.9400 eps=1.8657 time=42.7s
+epoch=184 step=18500 loss=0.2669 acc=0.9404 eps=1.8703 time=43.1s
+epoch=185 step=18600 loss=0.2669 acc=0.9412 eps=1.8748 time=42.8s
+epoch=186 step=18700 loss=0.2682 acc=0.9407 eps=1.8794 time=42.7s
+epoch=187 step=18800 loss=0.2662 acc=0.9408 eps=1.8839 time=42.3s
+epoch=188 step=18900 loss=0.2678 acc=0.9404 eps=1.8885 time=42.8s
+epoch=189 step=19000 loss=0.2674 acc=0.9393 eps=1.8930 time=42.9s
+epoch=190 step=19100 loss=0.2654 acc=0.9405 eps=1.8976 time=43.0s
+epoch=191 step=19200 loss=0.2680 acc=0.9404 eps=1.9021 time=42.7s
+epoch=192 step=19300 loss=0.2693 acc=0.9391 eps=1.9067 time=42.9s
+epoch=193 step=19400 loss=0.2738 acc=0.9387 eps=1.9112 time=42.8s
+epoch=194 step=19500 loss=0.2688 acc=0.9409 eps=1.9158 time=42.8s
+epoch=195 step=19600 loss=0.2703 acc=0.9388 eps=1.9203 time=43.0s
+epoch=196 step=19700 loss=0.2723 acc=0.9406 eps=1.9249 time=42.5s
+epoch=197 step=19800 loss=0.2710 acc=0.9414 eps=1.9294 time=42.9s
+epoch=198 step=19900 loss=0.2739 acc=0.9405 eps=1.9340 time=42.6s
+epoch=199 step=20000 loss=0.2744 acc=0.9406 eps=1.9385 time=42.7s
+epoch=200 step=20100 loss=0.2729 acc=0.9408 eps=1.9431 time=42.8s
+epoch=201 step=20200 loss=0.2699 acc=0.9410 eps=1.9476 time=42.5s
+epoch=202 step=20300 loss=0.2739 acc=0.9403 eps=1.9522 time=42.9s
+epoch=203 step=20400 loss=0.2747 acc=0.9410 eps=1.9567 time=42.5s
+epoch=204 step=20500 loss=0.2787 acc=0.9408 eps=1.9613 time=42.9s
+epoch=205 step=20600 loss=0.2739 acc=0.9404 eps=1.9658 time=42.7s
+epoch=206 step=20700 loss=0.2740 acc=0.9402 eps=1.9704 time=42.8s
+epoch=207 step=20800 loss=0.2697 acc=0.9416 eps=1.9749 time=42.7s
+epoch=208 step=20900 loss=0.2690 acc=0.9409 eps=1.9795 time=42.8s
+epoch=209 step=21000 loss=0.2680 acc=0.9424 eps=1.9840 time=42.8s
+epoch=210 step=21100 loss=0.2669 acc=0.9419 eps=1.9886 time=42.5s
+epoch=211 step=21200 loss=0.2683 acc=0.9426 eps=1.9931 time=42.6s
+epoch=212 step=21300 loss=0.2697 acc=0.9429 eps=1.9977 time=42.8s
+Budget exceeded.
+Training done (9148.549475 s).
+[final] loss=0.2682 acc=0.9407 eps=2.0000
+{'data/mnist/train.npz': ('approx', (2.0, 1e-05))}
+
+real	152m30.204s
+user	23m53.191s
+sys	2m12.216s

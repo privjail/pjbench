@@ -1,0 +1,379 @@
+
+Fri Feb 20 19:09:02 JST 2026
+--------------------------------------------------------------------------------
+eps         : 0.1
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (6.167734 s).
+
+Cosine Similarity: 0.139002
+Total Variation Distance: 0.746424
+
+real	0m52.713s
+user	0m39.184s
+sys	0m4.888s
+Fri Feb 20 19:09:54 JST 2026
+--------------------------------------------------------------------------------
+eps         : 1.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.443553 s).
+
+Cosine Similarity: 0.725883
+Total Variation Distance: 0.415616
+
+real	0m26.850s
+user	0m31.688s
+sys	0m3.327s
+Fri Feb 20 19:10:21 JST 2026
+--------------------------------------------------------------------------------
+eps         : 10.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.560867 s).
+
+Cosine Similarity: 0.897287
+Total Variation Distance: 0.184996
+
+real	0m23.077s
+user	0m28.653s
+sys	0m2.988s
+Fri Feb 20 19:10:44 JST 2026
+--------------------------------------------------------------------------------
+eps         : 0.1
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.562202 s).
+
+Cosine Similarity: 0.105458
+Total Variation Distance: 0.765870
+
+real	0m24.180s
+user	0m29.689s
+sys	0m3.127s
+Fri Feb 20 19:11:09 JST 2026
+--------------------------------------------------------------------------------
+eps         : 1.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.519902 s).
+
+Cosine Similarity: 0.736956
+Total Variation Distance: 0.416313
+
+real	0m22.966s
+user	0m28.381s
+sys	0m3.076s
+Fri Feb 20 19:11:32 JST 2026
+--------------------------------------------------------------------------------
+eps         : 10.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.480757 s).
+
+Cosine Similarity: 0.898141
+Total Variation Distance: 0.184471
+
+real	0m22.703s
+user	0m28.414s
+sys	0m2.914s
+Fri Feb 20 19:11:54 JST 2026
+--------------------------------------------------------------------------------
+eps         : 0.1
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.451159 s).
+
+Cosine Similarity: 0.127220
+Total Variation Distance: 0.757729
+
+real	0m22.565s
+user	0m28.222s
+sys	0m2.987s
+Fri Feb 20 19:12:17 JST 2026
+--------------------------------------------------------------------------------
+eps         : 1.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.509915 s).
+
+Cosine Similarity: 0.727534
+Total Variation Distance: 0.415911
+
+real	0m22.965s
+user	0m28.487s
+sys	0m2.984s
+Fri Feb 20 19:12:40 JST 2026
+--------------------------------------------------------------------------------
+eps         : 10.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.474342 s).
+
+Cosine Similarity: 0.896877
+Total Variation Distance: 0.187495
+
+real	0m22.810s
+user	0m28.501s
+sys	0m2.927s
+Fri Feb 20 19:13:03 JST 2026
+--------------------------------------------------------------------------------
+eps         : 0.1
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.476293 s).
+
+Cosine Similarity: 0.146003
+Total Variation Distance: 0.752719
+
+real	0m22.627s
+user	0m28.232s
+sys	0m3.049s
+Fri Feb 20 19:13:25 JST 2026
+--------------------------------------------------------------------------------
+eps         : 1.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.513551 s).
+
+Cosine Similarity: 0.735006
+Total Variation Distance: 0.410504
+
+real	0m23.012s
+user	0m28.480s
+sys	0m3.024s
+Fri Feb 20 19:13:48 JST 2026
+--------------------------------------------------------------------------------
+eps         : 10.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.455928 s).
+
+Cosine Similarity: 0.899019
+Total Variation Distance: 0.185279
+
+real	0m22.666s
+user	0m28.313s
+sys	0m3.006s
+Fri Feb 20 19:14:11 JST 2026
+--------------------------------------------------------------------------------
+eps         : 0.1
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.466325 s).
+
+Cosine Similarity: 0.111519
+Total Variation Distance: 0.763726
+
+real	0m22.582s
+user	0m28.194s
+sys	0m3.027s
+Fri Feb 20 19:14:34 JST 2026
+--------------------------------------------------------------------------------
+eps         : 1.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.519289 s).
+
+Cosine Similarity: 0.732994
+Total Variation Distance: 0.415172
+
+real	0m23.048s
+user	0m28.458s
+sys	0m3.097s
+Fri Feb 20 19:14:57 JST 2026
+--------------------------------------------------------------------------------
+eps         : 10.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.464936 s).
+
+Cosine Similarity: 0.896797
+Total Variation Distance: 0.184402
+
+real	0m22.611s
+user	0m28.288s
+sys	0m2.992s
+Fri Feb 20 19:15:19 JST 2026
+--------------------------------------------------------------------------------
+eps         : 0.1
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.489294 s).
+
+Cosine Similarity: 0.122163
+Total Variation Distance: 0.761069
+
+real	0m22.699s
+user	0m28.403s
+sys	0m2.969s
+Fri Feb 20 19:15:42 JST 2026
+--------------------------------------------------------------------------------
+eps         : 1.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.474061 s).
+
+Cosine Similarity: 0.728043
+Total Variation Distance: 0.419858
+
+real	0m22.913s
+user	0m28.388s
+sys	0m3.022s
+Fri Feb 20 19:16:05 JST 2026
+--------------------------------------------------------------------------------
+eps         : 10.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (4.471643 s).
+
+Cosine Similarity: 0.896897
+Total Variation Distance: 0.185974
+
+real	0m22.739s
+user	0m28.470s
+sys	0m2.930s

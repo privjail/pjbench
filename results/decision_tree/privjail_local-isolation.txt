@@ -1,0 +1,343 @@
+
+Fri Feb 20 17:37:45 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 0.1
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 262182).
+eps  : 0.1
+seed : None
+Decision tree constructed (55.656521 s).
+Consumed privacy budget (data/adult_train.csv): eps=0.0833
+node count: 66, leaf count: 62, depth: 5
+Accuracy: 0.780412 (11753 / 15060)
+
+real	1m0.105s
+user	0m28.716s
+sys	0m1.406s
+Fri Feb 20 17:38:46 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 1.0
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 262333).
+eps  : 1
+seed : None
+Decision tree constructed (102.458558 s).
+Consumed privacy budget (data/adult_train.csv): eps=1
+node count: 118, leaf count: 109, depth: 6
+Accuracy: 0.826295 (12444 / 15060)
+
+real	1m47.312s
+user	0m45.579s
+sys	0m2.601s
+Fri Feb 20 17:40:35 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 10.0
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 262507).
+eps  : 10
+seed : None
+Decision tree constructed (768.549531 s).
+Consumed privacy budget (data/adult_train.csv): eps=10
+node count: 1069, leaf count: 1003, depth: 6
+Accuracy: 0.836388 (12596 / 15060)
+
+real	12m53.578s
+user	4m52.714s
+sys	0m17.312s
+Fri Feb 20 17:53:31 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 0.1
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 262718).
+eps  : 0.1
+seed : None
+Decision tree constructed (32.873045 s).
+Consumed privacy budget (data/adult_train.csv): eps=0.05
+node count: 41, leaf count: 39, depth: 3
+Accuracy: 0.776494 (11694 / 15060)
+
+real	0m37.609s
+user	0m20.888s
+sys	0m0.863s
+Fri Feb 20 17:54:11 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 1.0
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 262861).
+eps  : 1
+seed : None
+Decision tree constructed (125.285760 s).
+Consumed privacy budget (data/adult_train.csv): eps=1
+node count: 155, leaf count: 144, depth: 6
+Accuracy: 0.828552 (12478 / 15060)
+
+real	2m10.350s
+user	0m54.837s
+sys	0m3.070s
+Fri Feb 20 17:56:22 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 10.0
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 263054).
+eps  : 10
+seed : None
+Decision tree constructed (613.244694 s).
+Consumed privacy budget (data/adult_train.csv): eps=10
+node count: 852, leaf count: 800, depth: 6
+Accuracy: 0.841501 (12673 / 15060)
+
+real	10m19.134s
+user	3m55.000s
+sys	0m13.455s
+Fri Feb 20 18:06:44 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 0.1
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 263258).
+eps  : 0.1
+seed : None
+Decision tree constructed (27.596308 s).
+Consumed privacy budget (data/adult_train.csv): eps=0.05
+node count: 28, leaf count: 26, depth: 3
+Accuracy: 0.791235 (11916 / 15060)
+
+real	0m32.477s
+user	0m18.624s
+sys	0m0.899s
+Fri Feb 20 18:07:19 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 1.0
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 263394).
+eps  : 1
+seed : None
+Decision tree constructed (144.200867 s).
+Consumed privacy budget (data/adult_train.csv): eps=1
+node count: 230, leaf count: 220, depth: 6
+Accuracy: 0.820385 (12355 / 15060)
+
+real	2m29.991s
+user	1m3.762s
+sys	0m3.040s
+Fri Feb 20 18:09:50 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 10.0
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 263566).
+eps  : 10
+seed : None
+Decision tree constructed (622.460874 s).
+Consumed privacy budget (data/adult_train.csv): eps=10
+node count: 815, leaf count: 759, depth: 6
+Accuracy: 0.842696 (12691 / 15060)
+
+real	10m28.259s
+user	3m54.671s
+sys	0m14.233s
+Fri Feb 20 18:20:21 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 0.1
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 263783).
+eps  : 0.1
+seed : None
+Decision tree constructed (46.908245 s).
+Consumed privacy budget (data/adult_train.csv): eps=0.0667
+node count: 61, leaf count: 58, depth: 4
+Accuracy: 0.777888 (11715 / 15060)
+
+real	0m51.754s
+user	0m26.169s
+sys	0m1.121s
+Fri Feb 20 18:21:15 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 1.0
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 263932).
+eps  : 1
+seed : None
+Decision tree constructed (134.200471 s).
+Consumed privacy budget (data/adult_train.csv): eps=1
+node count: 162, leaf count: 150, depth: 6
+Accuracy: 0.825166 (12427 / 15060)
+
+real	2m19.592s
+user	0m57.426s
+sys	0m3.474s
+Fri Feb 20 18:23:36 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 10.0
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 264103).
+eps  : 10
+seed : None
+Decision tree constructed (686.442248 s).
+Consumed privacy budget (data/adult_train.csv): eps=10
+node count: 953, leaf count: 896, depth: 6
+Accuracy: 0.840969 (12665 / 15060)
+
+real	11m31.559s
+user	4m21.492s
+sys	0m15.319s
+Fri Feb 20 18:35:09 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 0.1
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 264306).
+eps  : 0.1
+seed : None
+Decision tree constructed (33.252606 s).
+Consumed privacy budget (data/adult_train.csv): eps=0.05
+node count: 41, leaf count: 39, depth: 3
+Accuracy: 0.781806 (11774 / 15060)
+
+real	0m38.448s
+user	0m21.394s
+sys	0m0.941s
+Fri Feb 20 18:35:50 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 1.0
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 264446).
+eps  : 1
+seed : None
+Decision tree constructed (124.989107 s).
+Consumed privacy budget (data/adult_train.csv): eps=1
+node count: 157, leaf count: 146, depth: 6
+Accuracy: 0.827490 (12462 / 15060)
+
+real	2m9.784s
+user	0m54.238s
+sys	0m2.863s
+Fri Feb 20 18:38:01 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 10.0
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 264619).
+eps  : 10
+seed : None
+Decision tree constructed (779.600389 s).
+Consumed privacy budget (data/adult_train.csv): eps=10
+node count: 1074, leaf count: 1006, depth: 6
+Accuracy: 0.838845 (12633 / 15060)
+
+real	13m5.268s
+user	4m55.540s
+sys	0m17.305s
+Fri Feb 20 18:51:09 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 0.1
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 264826).
+eps  : 0.1
+seed : None
+Decision tree constructed (32.975758 s).
+Consumed privacy budget (data/adult_train.csv): eps=0.05
+node count: 41, leaf count: 39, depth: 3
+Accuracy: 0.794024 (11958 / 15060)
+
+real	0m38.154s
+user	0m21.358s
+sys	0m0.949s
+Fri Feb 20 18:51:49 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 1.0
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 264960).
+eps  : 1
+seed : None
+Decision tree constructed (130.886623 s).
+Consumed privacy budget (data/adult_train.csv): eps=1
+node count: 155, leaf count: 143, depth: 6
+Accuracy: 0.825963 (12439 / 15060)
+
+real	2m15.607s
+user	0m56.292s
+sys	0m3.340s
+Fri Feb 20 18:54:06 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 10.0
+seed        : None
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 265131).
+eps  : 10
+seed : None
+Decision tree constructed (842.910736 s).
+Consumed privacy budget (data/adult_train.csv): eps=10
+node count: 1243, leaf count: 1172, depth: 6
+Accuracy: 0.837251 (12609 / 15060)
+
+real	14m8.658s
+user	5m20.009s
+sys	0m18.154s

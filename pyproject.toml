@@ -1,0 +1,28 @@
+[project]
+name = "pjbench"
+version = "0.1.0"
+description = "PrivJail Benchmarks"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bokeh>=3.8.2",
+    "category-encoders>=2.6.4",
+    "numpy==2.1.3",
+    "pandas==2.2.3",
+    "plotly>=5.24.1",
+    "privjail==0.1.0",
+    "scikit-learn>=1.6.0",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["scripts"]
+
+[tool.uv.workspace]
+members = ["aim/mbi"]
+
+[tool.uv.sources]
+mbi = { workspace = true }

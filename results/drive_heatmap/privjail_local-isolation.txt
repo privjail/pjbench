@@ -1,0 +1,487 @@
+
+Fri Feb 20 19:23:15 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 0.1
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 267224).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.529078 s).
+
+Cosine Similarity: 0.125058
+Total Variation Distance: 0.755086
+
+Consumed privacy budget (data/tdrive.csv): eps=0.1
+
+real	0m26.561s
+user	0m20.300s
+sys	0m1.770s
+Fri Feb 20 19:23:42 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 1.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 267356).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.466730 s).
+
+Cosine Similarity: 0.733398
+Total Variation Distance: 0.418138
+
+Consumed privacy budget (data/tdrive.csv): eps=1
+
+real	0m26.461s
+user	0m20.281s
+sys	0m1.694s
+Fri Feb 20 19:24:09 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 10.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 267496).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.477827 s).
+
+Cosine Similarity: 0.896362
+Total Variation Distance: 0.182782
+
+Consumed privacy budget (data/tdrive.csv): eps=10
+
+real	0m26.709s
+user	0m20.448s
+sys	0m1.762s
+Fri Feb 20 19:24:37 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 0.1
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 267632).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.484483 s).
+
+Cosine Similarity: 0.120560
+Total Variation Distance: 0.761331
+
+Consumed privacy budget (data/tdrive.csv): eps=0.1
+
+real	0m26.581s
+user	0m20.343s
+sys	0m1.705s
+Fri Feb 20 19:25:05 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 1.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 267776).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.226389 s).
+
+Cosine Similarity: 0.731416
+Total Variation Distance: 0.420510
+
+Consumed privacy budget (data/tdrive.csv): eps=1
+
+real	0m23.762s
+user	0m17.756s
+sys	0m1.480s
+Fri Feb 20 19:25:30 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 10.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 267912).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.294853 s).
+
+Cosine Similarity: 0.898805
+Total Variation Distance: 0.185290
+
+Consumed privacy budget (data/tdrive.csv): eps=10
+
+real	0m24.078s
+user	0m17.722s
+sys	0m1.552s
+Fri Feb 20 19:25:56 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 0.1
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 268046).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.542695 s).
+
+Cosine Similarity: 0.128064
+Total Variation Distance: 0.756454
+
+Consumed privacy budget (data/tdrive.csv): eps=0.1
+
+real	0m26.664s
+user	0m20.313s
+sys	0m1.718s
+Fri Feb 20 19:26:23 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 1.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 268189).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.291933 s).
+
+Cosine Similarity: 0.728756
+Total Variation Distance: 0.415755
+
+Consumed privacy budget (data/tdrive.csv): eps=1
+
+real	0m24.156s
+user	0m17.966s
+sys	0m1.488s
+Fri Feb 20 19:26:49 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 10.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 268321).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.543643 s).
+
+Cosine Similarity: 0.898588
+Total Variation Distance: 0.184250
+
+Consumed privacy budget (data/tdrive.csv): eps=10
+
+real	0m26.669s
+user	0m20.328s
+sys	0m1.756s
+Fri Feb 20 19:27:16 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 0.1
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 268464).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.510412 s).
+
+Cosine Similarity: 0.109495
+Total Variation Distance: 0.765709
+
+Consumed privacy budget (data/tdrive.csv): eps=0.1
+
+real	0m26.809s
+user	0m20.446s
+sys	0m1.739s
+Fri Feb 20 19:27:44 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 1.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 268601).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.566034 s).
+
+Cosine Similarity: 0.728916
+Total Variation Distance: 0.419880
+
+Consumed privacy budget (data/tdrive.csv): eps=1
+
+real	0m28.945s
+user	0m22.202s
+sys	0m1.981s
+Fri Feb 20 19:28:14 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 10.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 268734).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.548677 s).
+
+Cosine Similarity: 0.895003
+Total Variation Distance: 0.187234
+
+Consumed privacy budget (data/tdrive.csv): eps=10
+
+real	0m26.272s
+user	0m19.915s
+sys	0m1.704s
+Fri Feb 20 19:28:42 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 0.1
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 268874).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.567428 s).
+
+Cosine Similarity: 0.113284
+Total Variation Distance: 0.764655
+
+Consumed privacy budget (data/tdrive.csv): eps=0.1
+
+real	0m26.334s
+user	0m19.933s
+sys	0m1.724s
+Fri Feb 20 19:29:09 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 1.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 269009).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.526154 s).
+
+Cosine Similarity: 0.729041
+Total Variation Distance: 0.421333
+
+Consumed privacy budget (data/tdrive.csv): eps=1
+
+real	0m26.771s
+user	0m20.383s
+sys	0m1.742s
+Fri Feb 20 19:29:37 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 10.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 269139).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.539263 s).
+
+Cosine Similarity: 0.897477
+Total Variation Distance: 0.186002
+
+Consumed privacy budget (data/tdrive.csv): eps=10
+
+real	0m26.696s
+user	0m20.358s
+sys	0m1.720s
+Fri Feb 20 19:30:05 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 0.1
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 269274).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.558942 s).
+
+Cosine Similarity: 0.132443
+Total Variation Distance: 0.754150
+
+Consumed privacy budget (data/tdrive.csv): eps=0.1
+
+real	0m27.128s
+user	0m20.660s
+sys	0m1.788s
+Fri Feb 20 19:30:33 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 1.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 269417).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.173284 s).
+
+Cosine Similarity: 0.731577
+Total Variation Distance: 0.414392
+
+Consumed privacy budget (data/tdrive.csv): eps=1
+
+real	0m24.495s
+user	0m18.524s
+sys	0m1.525s
+Fri Feb 20 19:30:58 JST 2026
+--------------------------------------------------------------------------------
+remote      : True
+host        : localhost
+port        : 12345
+eps         : 10.0
+max_freq    : 4
+grid_size   : 0.004
+visualize   : False
+--------------------------------------------------------------------------------
+Client connected to server localhost:12345 (pid = 269546).
+Dataset loaded.
+Binning done.
+User contribution bounded.
+Counts calculated.
+Counts revealed.
+
+Heatmap generated (5.583506 s).
+
+Cosine Similarity: 0.899085
+Total Variation Distance: 0.185944
+
+Consumed privacy budget (data/tdrive.csv): eps=10
+
+real	0m26.783s
+user	0m20.399s
+sys	0m1.698s
